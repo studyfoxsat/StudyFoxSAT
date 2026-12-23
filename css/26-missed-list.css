@@ -1,0 +1,7 @@
+#mlx .ms{margin:8px 0;border:1px solid var(--rule,#e2d9f3);border-radius:14px;background:var(--surface,#fff)}
+#mlx .ms-h{display:flex;flex-wrap:wrap;gap:4px 14px;padding:13px 16px;cursor:pointer;align-items:baseline}
+#mlx .ms-h span{flex:1 1 260px;min-width:0}#mlx .ms-h small{margin-left:auto;opacity:.7}
+#mlx .ms-b{padding:0 16px 14px}#mlx .ms-b p{white-space:pre-wrap;line-height:1.6}
+#mlx#mlx .ms-b button{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 14px;border-radius:10px;border:1px solid var(--rule,#e2d9f3);background:transparent;color:inherit;font:inherit;cursor:pointer}
+#mlx#mlx .ms-b button.ok{border-color:#16a34a;background:rgba(22,163,74,.16)}
+#mlx#mlx .ms-b button.no{border-color:#ef4444;background:rgba(239,68,68,.14)}

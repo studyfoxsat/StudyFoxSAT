@@ -1,0 +1,97 @@
+/* Mystery ranks: locked fox stays a silhouette, name and XP hidden until the previous rank is reached */
+html body .sfx-pane .sfx-card.lock{background:linear-gradient(165deg,#0d0b19,#090812)!important;border:1px dashed rgba(139,92,246,.28)!important;box-shadow:none!important}
+html body .sfx-pane .sfx-card.lock img{filter:brightness(0) blur(1.5px) drop-shadow(0 0 8px rgba(139,92,246,.55))!important;opacity:.55!important}
+html body .sfx-pane .sfx-card.lock:hover{transform:none;border-color:rgba(139,92,246,.45)!important}
+html body .sfx-pane .sfx-card.lock .sfx-cn{font-size:0!important;line-height:0;margin-top:8px}
+html body .sfx-pane .sfx-card.lock .sfx-cn:after{content:"? ? ?";font-size:13px;line-height:1.4;letter-spacing:.3em;font-weight:800;color:#6f64a0}
+html body .sfx-pane .sfx-card.lock .sfx-cx{font-size:0!important;background:rgba(255,255,255,.04)!important}
+html body .sfx-pane .sfx-card.lock .sfx-cx:after{content:"Hidden";font-size:10.5px;font-weight:600;color:#6f64a0}
+/* only the very next rank shows its requirement */
+html body .sfx-pane .sfx-card.cur+.sfx-card.lock{border-color:rgba(167,139,250,.5)!important;animation:sfxPulse 2.6s ease-in-out infinite}
+html body .sfx-pane .sfx-card.cur+.sfx-card.lock .sfx-cx{background:rgba(139,92,246,.16)!important}
+html body .sfx-pane .sfx-card.cur+.sfx-card.lock .sfx-cx:after{content:"Next rank";color:#c4a8ff}
+
+@keyframes sfxPulse{50%{box-shadow:0 0 22px rgba(139,92,246,.4)!important}}
+/* XP toast, level-up overlay and XP box → same purple neon look */
+html body .sf-xp-toast{border:1px solid rgba(167,139,250,.5)!important;border-radius:14px!important;background:linear-gradient(135deg,#17112e,#0c0a18)!important;color:#f3f0fc!important;box-shadow:0 0 28px rgba(139,92,246,.45)!important}
+html body .sf-xp-toast b{color:#c4a8ff!important}
+html body #sf-level-overlay{background:radial-gradient(circle at 50% 35%,rgba(139,92,246,.35),transparent 42%),rgba(6,4,14,.92)!important}
+html body #sf-level-overlay .sf-level-card{border:1px solid rgba(167,139,250,.45)!important;border-bottom:1px solid rgba(167,139,250,.45)!important;background:radial-gradient(circle at 50% 0,rgba(139,92,246,.35),transparent 50%),linear-gradient(145deg,#17112e,#0a0814 75%)!important;box-shadow:0 30px 110px #000b,0 0 60px rgba(139,92,246,.35)!important}
+html body #sf-level-overlay .sf-level-card:before{background:conic-gradient(from 0deg,transparent,#8b5cf6,transparent,#c4a8ff,transparent)!important}
+html body #sf-level-overlay .sf-level-card>.sf-level-content>div:nth-child(2){color:#c4a8ff!important}
+html body #sf-level-overlay .sf-level-icon{border-color:rgba(167,139,250,.5)!important;background:radial-gradient(circle,rgba(139,92,246,.3),transparent 68%)!important;filter:drop-shadow(0 0 22px rgba(139,92,246,.7))!important}
+html body #sf-level-overlay .sf-level-pill{background:linear-gradient(90deg,#6d3df0,#8b5cf6)!important;border-color:rgba(196,168,255,.5)!important}
+html body #sf-level-overlay .sf-level-card p[style]{color:#fff!important}
+html body #sf-level-overlay button{border:1px solid rgba(196,168,255,.6)!important;border-bottom:1px solid rgba(196,168,255,.6)!important;background:linear-gradient(135deg,#6d3df0,#8b5cf6)!important;box-shadow:0 10px 28px rgba(139,92,246,.45)!important}
+html body .sf-xp-journey{border:1px solid rgba(139,92,246,.3)!important;border-bottom:1px solid rgba(139,92,246,.3)!important;background:linear-gradient(160deg,#110e20,#0c0a18)!important;color:#f3f0fc!important}
+html body .sf-xp-journey .sf-xp-number{color:#c4a8ff!important;text-shadow:0 0 22px rgba(139,92,246,.5)}
+html body .sf-xp-journey .sf-xp-meter{border:1px solid rgba(167,139,250,.3)!important;background:rgba(255,255,255,.08)!important}
+html body .sf-xp-journey .sf-xp-meter span{background:linear-gradient(90deg,#6d3df0,#a78bfa)!important;box-shadow:0 0 14px rgba(139,92,246,.7)!important}
+/* Achievements pane: keep its own dark neon surface (the app-wide rule makes .dash-pane transparent) */
+html body .sat-root .sfx-pane,html body .sat-root .dash-pane.sfx-pane{background:radial-gradient(600px 320px at 85% -4%,rgba(139,92,246,.22),transparent 70%),radial-gradient(420px 300px at 0% 100%,rgba(99,60,200,.16),transparent 70%),#0a0814!important;border:1px solid rgba(139,92,246,.24)!important;border-radius:24px!important;backdrop-filter:none!important;overflow-y:auto!important;margin:0!important;box-sizing:border-box}
+html body .sat-root .sfx-pane .sfx-grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))!important}
+/* Evolution stage hero: paw-print trail */
+.sfx-pane{--paw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='43' rx='14' ry='11'/%3E%3Cellipse cx='14' cy='28' rx='6' ry='8' transform='rotate(-22 14 28)'/%3E%3Cellipse cx='26' cy='16' rx='6' ry='8.5' transform='rotate(-6 26 16)'/%3E%3Cellipse cx='39' cy='16' rx='6' ry='8.5' transform='rotate(6 39 16)'/%3E%3Cellipse cx='51' cy='28' rx='6' ry='8' transform='rotate(22 51 28)'/%3E%3C/svg%3E")}
+html body .sfx-pane .sfx-evo{position:relative;overflow:hidden;display:flex!important;flex-direction:row!important;align-items:center;justify-content:space-between;gap:clamp(20px,4vw,56px);min-height:0;padding:clamp(22px,3.4vw,40px);border-radius:24px;border:1px solid rgba(139,92,246,.32);background:linear-gradient(135deg,#171033,#0b0816 72%)}
+html body .sfx-pane .sfx-evo:before{display:none}
+html body .sfx-pane .sfx-evo:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(115deg,rgba(255,255,255,.028) 0 2px,transparent 2px 24px)}
+html body .sfx-pane .sfx-evo>div{max-width:none;position:relative;z-index:1}
+.sfx-evo-info{order:-1;flex:0 1 36%;min-width:0}
+.sfx-evo-stage{flex:1 1 auto;min-width:0;display:flex;align-items:flex-end;justify-content:space-between;gap:clamp(8px,2vw,24px)}
+.sfx-evo-cur{flex:0 0 auto}
+html body .sfx-pane .sfx-evo-cur img.sfx-hero-img{display:block;height:clamp(150px,17vw,200px);width:auto;max-width:none}
+.sfx-evo-trailpaws{position:relative;flex:1 1 auto;min-width:0;display:flex;align-items:center;justify-content:space-between;padding:0 4px clamp(34px,4vw,52px)}
+.sfx-paw{display:block;flex:0 0 auto;width:clamp(16px,2.3vw,32px);height:clamp(16px,2.3vw,32px);background:#2b2350;-webkit-mask:var(--paw) center/contain no-repeat;mask:var(--paw) center/contain no-repeat;transform:translateY(9px) rotate(82deg);transition:background .4s}
+.sfx-paw:nth-child(even){transform:translateY(-9px) rotate(98deg)}
+.sfx-paw.on{background:linear-gradient(135deg,#ffb04a,#ffd873);filter:drop-shadow(0 0 6px rgba(255,160,60,.8))}
+.sfx-paw.now{background:#a78bfa;animation:sfxPaw 1.4s ease-in-out infinite}
+@keyframes sfxPaw{50%{opacity:.3}}
+.sfx-evo-trailpaws span{position:absolute;left:50%;bottom:clamp(6px,1.4vw,18px);transform:translateX(-50%);font-size:11px;font-weight:700;letter-spacing:.06em;color:#b9a8ff;white-space:nowrap}
+.sfx-evo-next{position:relative;flex:0 0 auto;display:block}
+html body .sfx-pane .sfx-evo-next img{display:block;height:clamp(110px,13vw,160px);width:auto;max-width:none;filter:brightness(0) drop-shadow(0 0 10px rgba(139,92,246,.9));opacity:.85;animation:sfxGlow 2.6s ease-in-out infinite}
+@keyframes sfxGlow{50%{filter:brightness(0) drop-shadow(0 0 22px rgba(167,139,250,1));opacity:.6}}
+.sfx-evo-next b{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);font-size:36px;font-weight:800;color:#d2bcff;text-shadow:0 0 18px rgba(167,139,250,.95)}
+.sfx-trail{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 10px;margin-top:18px}
+.sfx-trail small{width:100%;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#9a8cc8;font-weight:700}
+.sfx-trail img{height:46px;width:auto;object-fit:contain;filter:drop-shadow(0 4px 8px rgba(139,92,246,.5))}
+.sfx-pct{font-size:28px;font-weight:800;line-height:1;background:linear-gradient(180deg,#fff 20%,#b79cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:820px){html body .sfx-pane .sfx-evo{flex-direction:column!important;align-items:stretch}.sfx-evo-info{flex:none}.sfx-evo-stage{width:100%;flex-wrap:wrap;align-items:flex-end;justify-content:space-between}.sfx-evo-trailpaws{order:3;flex:1 1 100%;padding:14px 2px 34px}.sfx-paw{width:20px;height:20px}.sfx-evo-trailpaws span{bottom:6px}}
+@media(prefers-reduced-motion:reduce){.sfx-paw.now,.sfx-evo-next img{animation:none}}
+/* Full-screen layout: hero stretches, everything else keeps its size */
+html body .sat-root .sfx-pane{display:flex!important;flex-direction:column;flex:1 1 auto!important;min-height:0;gap:14px;box-sizing:border-box;padding:clamp(14px,2vw,26px)!important}
+html body .sat-root .sfx-pane>*{margin:0!important;flex:0 0 auto}
+html body .sat-root .sfx-pane>.sfx-evo{flex:1 0 auto;min-height:clamp(210px,30vh,560px)}
+html body .sfx-pane .sfx-evo-cur img.sfx-hero-img{height:clamp(150px,min(17vw,34vh),310px)!important}
+html body .sfx-pane .sfx-evo-next img{height:clamp(110px,min(13vw,26vh),240px)!important}
+html body .sfx-pane .sfx-evo .sfx-name{font-size:clamp(32px,min(5vw,8vh),68px)}
+.sfx-earn-t{margin:4px 2px 10px;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9a8cc8}
+.sfx-earn-g{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sfx-earn-c{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:16px;border:1px solid rgba(139,92,246,.24);border-left:3px solid #8b5cf6;background:linear-gradient(165deg,#13102b,#0b0916);transition:transform .2s,border-color .2s,box-shadow .2s}
+.sfx-earn-c:hover{transform:translateY(-3px);border-color:rgba(167,139,250,.6);box-shadow:0 10px 30px -14px rgba(139,92,246,.7)}
+.sfx-earn-c b{display:block;font-size:22px;font-weight:800;line-height:1.1;background:linear-gradient(90deg,#ffb04a,#ffd873);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sfx-earn-c small{display:block;margin-top:3px;font-size:12.5px;color:#a99ad6}
+@media(max-width:820px){.sfx-earn-g{grid-template-columns:1fr 1fr}html body .sat-root .sfx-pane>.sfx-evo{min-height:0}}
+@media(max-width:420px){.sfx-earn-c{padding:12px 14px}.sfx-earn-c b{font-size:18px}}
+/* Level-up modal: show the fox of the unlocked rank */
+html body #sf-level-overlay{--paw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='43' rx='14' ry='11'/%3E%3Cellipse cx='14' cy='28' rx='6' ry='8' transform='rotate(-22 14 28)'/%3E%3Cellipse cx='26' cy='16' rx='6' ry='8.5' transform='rotate(-6 26 16)'/%3E%3Cellipse cx='39' cy='16' rx='6' ry='8.5' transform='rotate(6 39 16)'/%3E%3Cellipse cx='51' cy='28' rx='6' ry='8' transform='rotate(22 51 28)'/%3E%3C/svg%3E");background:radial-gradient(820px 480px at 12% 8%,rgba(139,92,246,.34),transparent 70%),radial-gradient(660px 460px at 92% 92%,rgba(255,138,61,.17),transparent 70%),rgba(10,6,24,.56)!important;backdrop-filter:blur(10px) saturate(130%)!important;-webkit-backdrop-filter:blur(10px) saturate(130%)!important}
+html body #sf-level-overlay,html body #sf-level-overlay *{font-family:Inter,'Segoe UI',system-ui,sans-serif!important}
+html body #sf-level-overlay{padding:14px!important;box-sizing:border-box}
+html body #sf-level-overlay .sf-level-card{box-sizing:border-box;width:min(640px,100%)!important;padding:clamp(26px,4.5vw,46px) clamp(20px,4vw,44px)!important;border:1px solid rgba(167,139,250,.38)!important;border-radius:28px!important;background:linear-gradient(160deg,rgba(30,22,62,.86),rgba(10,8,22,.92) 70%)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 30px 90px rgba(0,0,0,.55),0 0 60px rgba(139,92,246,.28)!important}
+html body #sf-level-overlay .sf-level-card:before{display:none!important}
+html body #sf-level-overlay .sf-level-card:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(115deg,rgba(255,255,255,.03) 0 2px,transparent 2px 24px)}
+html body #sf-level-overlay .sf-level-icon{position:relative;display:flex!important;align-items:flex-end;justify-content:center;gap:clamp(6px,2vw,16px);width:auto!important;height:auto!important;margin:0 auto 22px!important;padding-top:8px;border:0!important;border-radius:0!important;background:none!important;font-size:0!important;overflow:visible;filter:none!important;animation:none!important}
+html body #sf-level-overlay .sf-level-icon:before{content:"";position:absolute;left:50%;top:-34px;width:min(360px,92%);height:calc(100% + 40px);transform:translateX(-50%);background:linear-gradient(180deg,rgba(196,168,255,.4),rgba(139,92,246,.08) 72%,transparent);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%);pointer-events:none}
+html body #sf-level-overlay .sf-level-icon:after{content:"";position:absolute;left:50%;bottom:-8px;transform:translateX(-50%);width:72%;height:2px;background:linear-gradient(90deg,transparent,#a78bfa,transparent);box-shadow:0 0 16px 2px rgba(139,92,246,.7)}
+html body #sf-level-overlay .sf-level-icon img{position:relative;z-index:1;display:block;width:auto;max-width:none;object-fit:contain}
+html body #sf-level-overlay .sf-level-icon .sf-new{height:clamp(150px,24vh,215px);filter:drop-shadow(0 0 22px rgba(167,139,250,.7)) drop-shadow(0 10px 12px rgba(0,0,0,.5));animation:sfLvFloat 2.2s ease-in-out infinite alternate}
+html body #sf-level-overlay .sf-level-icon .sf-prev{position:absolute;right:calc(50% + 150px);bottom:0;height:clamp(60px,9vh,84px);opacity:.65;filter:grayscale(.3) brightness(.85) drop-shadow(0 4px 10px rgba(139,92,246,.4))}
+html body #sf-level-overlay .sf-trail{position:absolute;z-index:1;right:calc(50% + 82px);bottom:30px;display:flex;align-items:center;gap:6px}
+html body #sf-level-overlay .sf-trail .sfx-paw{width:17px;height:17px}
+@keyframes sfLvFloat{to{transform:translateY(-9px)}}
+html body #sf-level-overlay .sf-level-card>.sf-level-content>div:nth-child(2){font-size:11px!important;letter-spacing:.22em!important;color:#c4a8ff!important}
+html body #sf-level-overlay h2{margin:10px 0 12px!important;font-size:clamp(26px,4.8vw,44px)!important;font-weight:900!important;font-style:italic;text-transform:uppercase;line-height:1.05;letter-spacing:-.03em!important;background:linear-gradient(180deg,#fff 20%,#c4a8ff);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+html body #sf-level-overlay p{color:rgba(222,214,246,.82)!important;font-size:15px;line-height:1.65}
+html body #sf-level-overlay .sf-level-pill{margin:12px 0 6px;padding:8px 16px;border-radius:8px!important;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 0 20px rgba(139,92,246,.55)!important}
+html body #sf-level-overlay .sf-level-card p[style]{color:#ffd873!important;font-size:15px;letter-spacing:.02em}
+html body #sf-level-overlay button{margin-top:18px;padding:14px 34px!important;border-radius:14px!important;font-size:15px;font-weight:800;color:#fff;box-shadow:0 12px 30px rgba(139,92,246,.5)!important}
+@media(max-width:520px){html body #sf-level-overlay .sf-level-icon .sf-new{height:150px}html body #sf-level-overlay .sf-level-icon .sf-prev{height:52px;right:calc(50% + 112px)}html body #sf-level-overlay .sf-trail{right:calc(50% + 62px);bottom:22px;gap:4px}html body #sf-level-overlay .sf-trail .sfx-paw{width:13px;height:13px}}

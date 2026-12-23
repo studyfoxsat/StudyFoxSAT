@@ -1,0 +1,7 @@
+/* CLAUDE-CHANGE 29: same animated background, only fainter. Change the one number: 0 = hidden, 1 = as before */
+:root{--sf-bg-strength:.4}
+html body .sf-bg,html body .sf-math,html body .auth-math{opacity:var(--sf-bg-strength)!important}
+/* CLAUDE-CHANGE 30: nav dropdowns are solid and above page content on every screen */
+html body #root .sat-root .sat-topnav{z-index:200}
+html body #root .sat-root.sat-root.sat-root.sat-root .sat-topnav.sat-topnav .sat-nav-group.sat-nav-group .sat-nav-group-items.sat-nav-group-items{background:var(--surface,#fff)!important;opacity:1!important;backdrop-filter:none!important;animation:none!important}
+body:has(#mlx:not([hidden])) #root .sat-root .sat-topnav{z-index:9500!important}

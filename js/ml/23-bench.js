@@ -1,0 +1,1 @@
+/* Benchmark on simulated students, produced by tests/benchmark.js */window.SF_BENCH={"students": 300, "answers": 120, "v1": {"auc": 0.6474, "logLoss": 0.6522, "brier": 0.2289, "ece": 0.0795}, "v2": {"auc": 0.6522, "logLoss": 0.6563, "brier": 0.2265, "ece": 0.0745}};

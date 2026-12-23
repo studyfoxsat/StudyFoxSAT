@@ -1,0 +1,9 @@
+/* Tables built from "a | b" rows and visual specs: real grid, readable in light & dark */
+.sf-sat-tablewrap{overflow-x:auto;margin:6px 0 16px;max-width:100%}
+.sf-sat-table{border-collapse:collapse;min-width:240px;font-size:15px;font-variant-numeric:tabular-nums;color:inherit;background:transparent}
+.sf-sat-table th,.sf-sat-table td{border:1.5px solid var(--ink,currentColor);padding:8px 22px;text-align:center;white-space:nowrap}
+.sf-sat-table th{background:var(--rule,rgba(128,128,128,.22));font-weight:700;font-style:italic}
+.sf-sat-table th.sf-sat-rowhead{font-style:normal;text-align:left}
+.sf-sat-figtitle{font-weight:700;text-align:center;margin-bottom:8px}
+.sf-sat-figure{margin:6px 0 16px}
+.sat-root .msg-bubble .sf-sat-table th,.sat-root .msg-bubble .sf-sat-table td{padding:6px 14px}

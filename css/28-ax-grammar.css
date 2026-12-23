@@ -1,0 +1,99 @@
+
+/* Grammar & Math Rules page: matched to the Answer Predictor (#mlx .ax). Values are copied from the AX styles. */
+html body .sat-root .gr-pane {--gr-ok:#12a679;--gr-no:#d9534f;max-width:1120px!important;padding:18px 18px 56px!important}
+
+/* HERO = .ax-hero */
+html body .sat-root .gr-pane .gr-hero{display:flex!important;align-items:center;justify-content:space-between;gap:28px;padding:34px!important;border-radius:28px!important;border:0!important;color:#fff!important;background:radial-gradient(520px 260px at 92% -20%,rgba(255,255,255,.28),transparent 70%),linear-gradient(135deg,#6d28e8 0%,#9a5cff 55%,#5b8dff 100%)!important;box-shadow:0 30px 60px -34px rgba(90,40,200,.8)!important;margin-bottom:0}
+html body .sat-root .gr-pane .gr-hero::after{opacity:.08}
+html body .sat-root .gr-pane .gr-eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+html body .sat-root .gr-pane .gr-hero h2{font-size:42px!important;line-height:1.05!important;letter-spacing:-.02em!important;font-weight:800;margin:8px 0 10px!important;color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important}
+html body .sat-root .gr-pane .gr-hero p{display:block!important;margin:0 0 18px!important;max-width:46ch;opacity:.92;font-size:15.5px!important;line-height:1.55}
+html body .sat-root .gr-pane .gr-sub{display:inline-flex;margin-top:0;padding:4px;gap:2px;border-radius:14px!important;background:rgba(255,255,255,.18)!important;border:0!important}
+html body .sat-root .gr-pane .gr-sub button{height:36px;padding:0 18px;border-radius:10px!important;font-weight:700;opacity:1;color:#fff}
+html body .sat-root .gr-pane .gr-sub button.on{background:#fff!important;color:#5b21d6!important;box-shadow:none!important}
+html body .sat-root .gr-pane .gr-stats{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+html body .sat-root .gr-pane .gr-stat{padding:10px 16px!important;min-width:104px!important;border:0!important;border-radius:16px!important;background:rgba(255,255,255,.16)!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+html body .sat-root .gr-pane .gr-stat b{font-size:22px!important;line-height:1.1}
+html body .sat-root .gr-pane .gr-stat span{font-size:12px!important;opacity:.85}
+html body .sat-root .gr-pane .gr-reset{height:36px;padding:0 16px!important;border-radius:12px!important;border:0!important;background:rgba(255,255,255,.18)!important;color:#fff;font-weight:700}
+html body .sat-root .gr-pane .gr-reset:hover{background:rgba(255,255,255,.28)!important}
+
+/* LAYOUT */
+html body .sat-root .gr-pane .gr-body{gap:22px!important;margin-top:26px!important}
+html body .sat-root .gr-pane .gr-side{gap:10px;z-index:2;padding:4px 6px 8px 2px!important}
+html body .sat-root .gr-pane .gr-main{position:relative;z-index:1}
+
+/* TOPIC LIST = .ax-skill (18px row, active = violet outline + 3px halo) */
+html body .sat-root .gr-pane .gr-gh{display:inline-block;align-self:flex-start;margin:12px 2px 0;padding:4px 11px;border-radius:99px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:rgba(154,92,255,.14);color:#7a2ff0!important}
+html body .sat-root[data-theme=dark] .gr-pane .gr-gh{color:#c9b0ff!important}
+html body .sat-root .gr-pane .gr-topic{padding:12px 16px!important;border-radius:18px!important;border:1px solid var(--rule)!important;background:var(--surface)!important;color:var(--ink)!important;box-shadow:none!important}
+html body .sat-root .gr-pane .gr-topic:hover{border-color:#9a5cff!important;box-shadow:0 14px 30px -22px rgba(122,47,240,.8)!important;transform:translateY(-1px)}
+html body .sat-root .gr-pane .gr-topic.on{border-color:#9a5cff!important;background:var(--surface)!important;color:var(--ink)!important;box-shadow:0 0 0 3px rgba(154,92,255,.14)!important}
+html body .sat-root .gr-pane .gr-tic{width:34px!important;height:34px!important;border-radius:50%!important;background:var(--bg-deep)!important;color:#7a2ff0!important}
+html body .sat-root .gr-pane .gr-topic.on .gr-tic{background:#9a5cff!important;color:#fff!important}
+html body .sat-root .gr-pane .gr-tt b{font-size:14.5px!important}
+html body .sat-root .gr-pane .gr-tt small{font-size:12px!important;opacity:1;color:var(--ink-soft)}
+html body .sat-root .gr-pane .gr-bar-m{height:8px!important;border-radius:99px!important;background:var(--rule)!important;margin-top:8px}
+html body .sat-root .gr-pane .gr-bar-m i,html body .sat-root .gr-pane .gr-topic.on .gr-bar-m i{border-radius:99px!important;background:linear-gradient(135deg,#7a2ff0,#9a5cff 62%,#67adff)!important}
+html body .sat-root .gr-pane .gr-topic.on .gr-bar-m{background:var(--rule)!important}
+html body .sat-root .gr-pane .gr-done{background:#12a679!important}
+
+/* SECTION HEADER = .ax-sec-h ; Learn/Practice = #mlx nav pill group */
+html body .sat-root .gr-pane .gr-mh h3{font-size:24px!important;letter-spacing:-.01em!important;font-weight:800}
+
+/* CARDS = .ax-card */
+html body .sat-root .gr-pane .gr-card{padding:20px!important;margin-bottom:18px!important;border:1px solid var(--rule)!important;border-radius:22px!important;box-shadow:var(--ax-shadow)!important;background:var(--surface)!important}
+html body .sat-root .gr-pane .gr-card h4{font-size:11.5px!important;letter-spacing:.14em!important;font-weight:800;color:#9a5cff!important}
+html body .sat-root .gr-pane .gr-pts{gap:14px!important;margin-bottom:18px!important}
+html body .sat-root .gr-pane .gr-pt{padding:18px!important;border-radius:22px!important;border:1px solid var(--rule)!important;border-top:4px solid #9a5cff!important;box-shadow:var(--ax-shadow)}
+html body .sat-root .gr-pane .gr-pt i{border-radius:50%!important;width:28px!important;height:28px!important}
+html body .sat-root .gr-pane .gr-tip{border-radius:22px!important;border:1px solid rgba(154,92,255,.55)!important;background:linear-gradient(180deg,rgba(154,92,255,.09),transparent 46%),var(--surface)!important;box-shadow:var(--ax-shadow)}
+html body .sat-root .gr-pane .gr-tip>span{border-radius:50%!important}
+
+/* BUTTONS = .ax-btn */
+html body .sat-root .gr-pane .gr-btn{height:42px;padding:0 24px!important;border-radius:12px!important;font-weight:800!important;box-shadow:0 18px 34px -19px rgba(122,47,240,.9),0 1px 0 rgba(255,255,255,.38) inset!important}
+html body .sat-root .gr-pane .gr-btn.alt{background:var(--surface)!important;color:var(--ink)!important;border:1px solid var(--rule)!important;box-shadow:none!important}
+html body .sat-root .gr-pane .gr-hbtn{border-radius:12px!important}
+
+/* PRACTICE */
+html body .sat-root .gr-pane .gr-prog{gap:6px;margin-bottom:20px}
+html body .sat-root .gr-pane .gr-prog i{height:10px!important;border-radius:99px!important;background:var(--rule)!important}
+html body .sat-root .gr-pane .gr-prog i.d{background:linear-gradient(135deg,#7a2ff0,#9a5cff 62%,#67adff)!important}
+html body .sat-root .gr-pane .gr-chp{border-radius:99px;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--surface)!important}
+html body .sat-root .gr-pane .gr-q{font-size:22px!important;letter-spacing:-.01em}
+html body .sat-root .gr-pane .gr-opts{gap:12px}
+html body .sat-root .gr-pane .gr-opt{padding:13px 16px!important;border-radius:18px!important;border:1px solid var(--rule)!important;background:var(--surface)!important;font-weight:600}
+html body .sat-root .gr-pane .gr-opt .gr-l{border-radius:50%!important;background:var(--bg-deep)!important;color:#7a2ff0!important}
+html body .sat-root .gr-pane .gr-opt:hover:not([disabled]){border-color:#9a5cff!important;box-shadow:0 14px 30px -22px rgba(122,47,240,.8)!important;transform:translateX(3px)}
+html body .sat-root .gr-pane .gr-opt:hover:not([disabled]) .gr-l{background:#9a5cff!important;color:#fff!important}
+html body .sat-root .gr-pane .gr-opt.ok{border-color:#12a679!important;background:rgba(18,166,121,.12)!important}
+html body .sat-root .gr-pane .gr-opt.ok .gr-l{background:#12a679!important;color:#fff!important}
+html body .sat-root .gr-pane .gr-opt.no{border-color:#d9534f!important;background:rgba(217,83,79,.10)!important}
+html body .sat-root .gr-pane .gr-opt.no .gr-l{background:#d9534f!important;color:#fff!important}
+html body .sat-root .gr-pane .gr-fb{border-radius:22px!important}
+html body .sat-root .gr-pane .gr-fb.g{background:rgba(18,166,121,.10)!important;border-color:rgba(18,166,121,.45)!important}
+html body .sat-root .gr-pane .gr-fb.b{background:rgba(217,83,79,.08)!important;border-color:rgba(217,83,79,.45)!important}
+html body .sat-root .gr-pane .gr-fb.g>span{background:#12a679!important}
+html body .sat-root .gr-pane .gr-fb.b>span{background:#d9534f!important}
+html body .sat-root .gr-pane .gr-res h5{font-size:26px}
+html body .sat-root .gr-pane .gr-rv div{background:var(--bg-deep)!important;border-radius:14px}
+
+@media(max-width:980px){html body .sat-root .gr-pane .gr-hero{padding:24px!important;flex-direction:column;align-items:flex-start}html body .sat-root .gr-pane .gr-hero h2{font-size:34px!important}html body .sat-root .gr-pane .gr-stats{justify-content:flex-start}}
+@media(max-width:860px){html body .sat-root .gr-pane .gr-body{gap:16px!important;margin-top:20px!important}html body .sat-root .gr-pane .gr-topic{min-width:230px}html body .sat-root .gr-pane .gr-pts{grid-template-columns:minmax(0,1fr)!important}}
+
+/* HEADER of the lesson area: a floating card (no dark band), tabs inside it */
+html body .sat-root .gr-pane .gr-mh{position:sticky;top:6px;z-index:3;margin:0 0 18px!important;padding:10px 12px 10px 20px!important;border-radius:22px;border:1px solid var(--rule);background:color-mix(in srgb,var(--surface) 94%,transparent)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:var(--ax-shadow)}
+html body .sat-root .gr-pane .gr-mh h3{font-size:24px!important;letter-spacing:-.01em!important;font-weight:800;margin:0}
+html body .sat-root .gr-pane .gr-seg{padding:4px!important;gap:4px;border-radius:999px!important;background:var(--bg-deep)!important;border:0!important;box-shadow:none!important}
+html body .sat-root .gr-pane .gr-seg button{height:38px;padding:0 22px!important;border-radius:999px!important;font-weight:700;font-size:13.5px;color:var(--ink-soft)!important;background:transparent!important}
+html body .sat-root .gr-pane .gr-seg button:hover:not(.on){color:var(--ink)!important}
+html body .sat-root .gr-pane .gr-seg button.on{background:linear-gradient(135deg,#7a2ff0,#9a5cff 62%,#67adff)!important;color:#fff!important;box-shadow:0 14px 28px -16px rgba(122,47,240,.9)!important}
+
+/* scrollbars: thin violet, no arrow buttons (the old ones showed a stray triangle) */
+html body .sat-root .gr-pane,html body .sat-root .gr-pane .gr-side,html body .sat-root .gr-pane .gr-main{scrollbar-width:thin;scrollbar-color:rgba(154,92,255,.55) transparent}
+html body .sat-root .gr-pane::-webkit-scrollbar,html body .sat-root .gr-pane .gr-side::-webkit-scrollbar,html body .sat-root .gr-pane .gr-main::-webkit-scrollbar{width:8px;height:8px}
+html body .sat-root .gr-pane::-webkit-scrollbar-button,html body .sat-root .gr-pane .gr-side::-webkit-scrollbar-button,html body .sat-root .gr-pane .gr-main::-webkit-scrollbar-button{display:none;width:0;height:0}
+html body .sat-root .gr-pane::-webkit-scrollbar-track,html body .sat-root .gr-pane .gr-side::-webkit-scrollbar-track,html body .sat-root .gr-pane .gr-main::-webkit-scrollbar-track{background:transparent}
+html body .sat-root .gr-pane::-webkit-scrollbar-thumb,html body .sat-root .gr-pane .gr-side::-webkit-scrollbar-thumb,html body .sat-root .gr-pane .gr-main::-webkit-scrollbar-thumb{background:rgba(154,92,255,.55);border-radius:99px}
+html body .sat-root .gr-pane .gr-side{padding-right:8px!important}
+@media(max-width:560px){html body .sat-root .gr-pane .gr-mh{padding:10px 10px 10px 14px!important}html body .sat-root .gr-pane .gr-mh h3{font-size:20px!important}html body .sat-root .gr-pane .gr-seg button{padding:0 14px!important}}

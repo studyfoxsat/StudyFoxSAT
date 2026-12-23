@@ -1,0 +1,4 @@
+:focus-visible{outline:3px solid #9a5cff;outline-offset:2px}
+body:has(.composer-input) .sfl-btn{bottom:136px!important}
+#sf-offline{position:fixed;left:50%;transform:translateX(-50%);bottom:12px;z-index:99999;padding:10px 16px;border-radius:10px;background:#7c2d12;color:#fff;font:600 14px Inter,system-ui,sans-serif;width:max-content;max-width:90vw}
+#sf-offline[hidden]{display:none}

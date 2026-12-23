@@ -1,0 +1,30 @@
+/* Grammar practice: editorial typography inspired by polished language-learning textbooks. */
+html body .sat-root .qz-pane{max-width:1120px!important;padding:clamp(18px,3vw,38px) clamp(14px,3vw,34px) 56px!important;}
+html body .sat-root .qz-wrap{max-width:850px!important;gap:24px!important;}
+html body .sat-root .qz-card{padding:clamp(22px,4vw,42px)!important;border:1px solid color-mix(in srgb,var(--ink) 15%,transparent)!important;border-radius:20px!important;background:var(--surface)!important;box-shadow:0 12px 34px rgba(0,0,0,.075)!important;}
+html body .sat-root .qz-card:before{display:none!important;}
+html body .sat-root .qz-top{padding-bottom:20px!important;margin-bottom:26px!important;border-bottom:1px solid color-mix(in srgb,var(--ink) 13%,transparent)!important;align-items:flex-start!important;}
+html body .sat-root .qz-eyebrow{font-family:Arial,Helvetica,sans-serif!important;font-size:10px!important;font-weight:750!important;letter-spacing:.13em!important;text-transform:uppercase!important;border-radius:5px!important;padding:7px 10px!important;}
+html body .sat-root .qz-badge{border-radius:5px!important;font-size:12px!important;font-weight:600!important;}
+html body .sat-root .qz-q{font-family:Georgia,'Times New Roman',serif!important;font-size:clamp(20px,2.1vw,25px)!important;line-height:1.62!important;font-weight:400!important;letter-spacing:-.012em!important;margin:0 0 28px!important;max-width:72ch!important;color:var(--ink)!important;}
+html body .sat-root .qz-q strong,html body .sat-root .qz-q b{font-weight:700!important;}
+html body .sat-root .qz-choices{gap:12px!important;}
+html body .sat-root .qz-choice{grid-template-columns:38px minmax(0,1fr) auto!important;gap:15px!important;min-height:66px!important;padding:15px 18px!important;border:1px solid color-mix(in srgb,var(--ink) 17%,transparent)!important;border-radius:12px!important;background:color-mix(in srgb,var(--surface) 94%,var(--ink))!important;box-shadow:none!important;transition:border-color .16s ease,background .16s ease,transform .16s ease!important;}
+html body .sat-root .qz-choice:hover:not(:disabled){transform:translateY(-1px)!important;border-color:color-mix(in srgb,var(--red) 58%,var(--ink))!important;background:color-mix(in srgb,var(--red) 4%,var(--surface))!important;}
+html body .sat-root .qz-choice:focus-visible{outline:3px solid color-mix(in srgb,var(--red) 58%,transparent)!important;outline-offset:3px!important;}
+html body .sat-root .qz-choice> :first-child{font-family:Arial,Helvetica,sans-serif!important;font-size:13px!important;font-weight:700!important;}
+html body .sat-root .qz-ct,html body .sat-root .qz-choice span{font-family:Georgia,'Times New Roman',serif!important;font-size:17px!important;line-height:1.55!important;font-weight:400!important;}
+html body .sat-root .qz-choice[aria-pressed="true"],html body .sat-root .qz-choice.is-selected{border-color:var(--red)!important;background:color-mix(in srgb,var(--red) 7%,var(--surface))!important;}
+html body .sat-root .qz-fb{border-radius:12px!important;padding:20px 22px!important;border-left:3px solid var(--red)!important;box-shadow:none!important;}
+html body .sat-root .qz-fb p,html body .sat-root .qz-fb .qz-fb-text{font-family:Georgia,'Times New Roman',serif!important;font-size:16px!important;line-height:1.7!important;font-weight:400!important;}
+html body .sat-root .qz-actions{gap:12px!important;margin-top:24px!important;}
+html body .sat-root .qz-btn{min-height:46px!important;padding:12px 19px!important;border-radius:9px!important;font-family:Arial,Helvetica,sans-serif!important;font-size:13px!important;font-weight:700!important;letter-spacing:.01em!important;}
+html body .sat-root .qz-stats{gap:12px!important;}
+html body .sat-root .qz-stat{border-radius:12px!important;box-shadow:none!important;}
+html body .sat-root .qz-stat-label{font-size:11px!important;letter-spacing:.06em!important;text-transform:uppercase!important;}
+html body .sat-root .qz-stat-value{font-variant-numeric:tabular-nums!important;}
+html body .sat-root .qz-setup{border-radius:16px!important;}
+html body .sat-root .qz-setup h1,html body .sat-root .qz-setup h2,html body .sat-root .qz-title{font-family:Georgia,'Times New Roman',serif!important;font-weight:400!important;letter-spacing:-.025em!important;line-height:1.2!important;}
+html body .sat-root .qz-explanation,html body .sat-root .qz-hint{line-height:1.7!important;}
+@media(max-width:640px){html body .sat-root .qz-card{padding:22px 17px!important;border-radius:15px!important;}html body .sat-root .qz-q{font-size:20px!important;line-height:1.6!important;}html body .sat-root .qz-choice{grid-template-columns:32px minmax(0,1fr) auto!important;gap:11px!important;padding:12px!important;min-height:60px!important;}html body .sat-root .qz-ct,html body .sat-root .qz-choice span{font-size:16px!important;}html body .sat-root .qz-fb{padding:16px!important;}}
+@media(prefers-reduced-motion:reduce){html body .sat-root .qz-choice{transition:none!important;}}

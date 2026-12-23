@@ -1,0 +1,20 @@
+/* Chat font + layout fixes: consistent English font throughout tutor chat */
+.sat-root .chat-pane,.sat-root .msg-bubble,.sat-root .msg-bubble *,.sat-root .composer,.sat-root .composer *,.sat-root .chip,.sat-root .chat-empty,.sat-root .chat-empty *{font-family:var(--font-body)!important}
+.sat-root .msg-bubble{font-size:14.5px!important;line-height:1.65!important;font-weight:450;letter-spacing:0;overflow-wrap:anywhere;word-break:normal}
+.sat-root .msg-bubble .sf-sat-table,.sat-root .msg-bubble table{font-size:13px}
+.sat-root .composer-input{font-size:14.5px!important;line-height:1.5;resize:none;min-height:38px;max-height:160px;overflow-y:auto;font-family:var(--font-body)!important;color:var(--ink)}
+.sat-root .composer-input::placeholder{font-family:var(--font-body)!important;opacity:.6}
+.sat-root .composer select,.sat-root .composer option{font-family:var(--font-body)!important}
+.sat-root .msg-image{max-width:min(100%,360px)!important;max-height:300px!important;border-radius:12px!important}
+.sf-chatimg{margin:10px 0;max-width:100%;display:block}
+.sf-chatimg-box{position:relative;display:inline-block;max-width:100%;border-radius:12px;overflow:hidden;border:1px solid var(--rule,#ddd);background:var(--surface-alt,#f1ebfc)}
+.sf-chatimg img{display:block;max-width:100%;max-height:300px;object-fit:contain;cursor:zoom-in;margin:0}
+.sf-chatimg figcaption{font-size:12px;line-height:1.45;color:var(--ink-soft,#6b5a8a);margin-top:5px}
+.sf-chatimg figcaption a{color:inherit;text-decoration:underline}
+.sf-chatimg-skel{width:min(320px,70vw);height:160px;display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--ink-soft,#6b5a8a)}
+.sf-fs-btn{position:absolute;top:8px;right:8px;z-index:6;width:34px;height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(10,5,25,.55);color:#fff;font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(6px);opacity:.85;transition:opacity .15s,transform .15s}
+.sf-fs-btn:hover{opacity:1;transform:scale(1.06)}
+.lesson-player-frame:fullscreen,.lesson-player-frame:-webkit-full-screen{aspect-ratio:auto!important;width:100vw!important;height:100vh!important;border-radius:0!important;background:#05070c}
+.lesson-player-frame.sf-fs-fake{position:fixed!important;inset:0!important;z-index:99998;width:100vw!important;height:100dvh!important;aspect-ratio:auto!important;border-radius:0!important}
+.sf-zoom{position:fixed;inset:0;z-index:99999;background:rgba(10,5,25,.86);display:flex;align-items:center;justify-content:center;padding:18px;cursor:zoom-out}
+.sf-zoom img{max-width:100%;max-height:100%;border-radius:10px;background:#fff}

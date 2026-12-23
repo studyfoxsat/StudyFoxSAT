@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.sat-nav-group-items button');if(b)b.blur()});

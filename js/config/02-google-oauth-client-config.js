@@ -1,0 +1,1 @@
+window.STUDYFOX_GOOGLE_CLIENT_ID="906431518402-br8sla8q8ee8smlgmd7ukcue9l4hphpc.apps.googleusercontent.com";window.VITE_GOOGLE_CLIENT_ID="906431518402-br8sla8q8ee8smlgmd7ukcue9l4hphpc.apps.googleusercontent.com";

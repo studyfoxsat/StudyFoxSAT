@@ -1,0 +1,8 @@
+/* Chat: keep messages clear of the floating Upgrade pill and inside the viewport */
+html body .chat-pane{padding-top:68px!important;padding-left:clamp(16px,3vw,40px)!important;padding-right:clamp(16px,3vw,40px)!important;box-sizing:border-box!important;scroll-padding-top:68px}
+html body .chat-pane .msg-row{max-width:100%!important}
+html body .chat-pane .msg-bubble{max-width:min(920px,92%)!important;box-sizing:border-box!important}
+html body .chat-pane .msg-bubble.user{margin-right:0!important;word-break:break-word}
+/* Upgrade pill: same look, a touch larger, always above the chat */
+html body #root .sat-root.sat-root .sat-upgrade-btn{font-size:14px!important;padding:8px 16px!important;z-index:60!important}
+@media (max-width:900px){html body .chat-pane{padding-top:60px!important}}

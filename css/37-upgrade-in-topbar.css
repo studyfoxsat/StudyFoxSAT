@@ -1,0 +1,3 @@
+/* header strip is fully hidden; its Upgrade button is mirrored into the top bar (see script) */
+html body #root .sat-root.sat-root .sat-page-header{display:none!important}
+html body #root .sat-root.sat-root .sat-topnav .sf-upg-clone{margin-left:auto!important;flex:none!important;display:inline-flex!important;align-items:center;gap:6px}

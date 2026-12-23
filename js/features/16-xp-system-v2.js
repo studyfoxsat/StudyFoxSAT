@@ -1,0 +1,44 @@
+(function(){
+'use strict';
+const KEY='studyfox_xp_journey_v2';
+const LEVELS=(window.SFXT&&window.SFXT.length?window.SFXT.slice():[0,100,250,450,700,1000,1400,1850,2400,3100]);
+const NAMES=(window.SFXN&&window.SFXN.length?window.SFXN.slice():['New Explorer','Curious Learner','Skill Builder','Focused Scholar','Problem Solver','SAT Strategist','Advanced Thinker','Practice Champion','Elite Achiever','SAT Ready']);
+let data;try{data=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){data={}}
+if(!data||typeof data.xp!=='number')data={xp:0,events:{},readyTests:0,shownReady:false};
+data.events=data.events||{};data.readyTests=Number(data.readyTests)||0;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}}
+function level(xp){let n=0;for(let i=0;i<LEVELS.length;i++)if(xp>=LEVELS[i])n=i;return n}
+function toast(points,label){let old=document.querySelector('.sf-xp-toast');if(old)old.remove();let el=document.createElement('div');el.className='sf-xp-toast';el.textContent='+'+Number(points)+' XP ';let sp=document.createElement('span');sp.style.fontWeight='600';sp.textContent='· '+label;el.appendChild(sp);document.body.appendChild(el);setTimeout(()=>el.remove(),2500)}
+function confetti(){let c=document.createElement('canvas');c.style='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2147483001';document.body.appendChild(c);let x=c.getContext('2d'),w=c.width=innerWidth,h=c.height=innerHeight,parts=[];for(let i=0;i<170;i++)parts.push({x:Math.random()*w,y:-Math.random()*h*.7,v:2+Math.random()*5,r:3+Math.random()*5,a:Math.random()*6.28,col:['#8b5cf6','#c4a8ff','#ffb04a','#ffffff'][i%4]});let frame=0;function draw(){x.clearRect(0,0,w,h);parts.forEach(p=>{p.y+=p.v;p.x+=Math.sin((p.y+p.r)/24);x.save();x.translate(p.x,p.y);x.rotate(p.a+frame*.02);x.fillStyle=p.col;x.fillRect(-p.r,-p.r,p.r*1.5,p.r*1.5);x.restore()});if(++frame<150)requestAnimationFrame(draw);else c.remove()}draw()}
+function celebrate(lvl){let final=lvl===LEVELS.length-1;let wrap=document.createElement('div');wrap.id='sf-level-overlay';wrap.innerHTML='<div class="sf-level-card"><div class="sf-level-content"><div class="sf-level-icon">'+(window.SFXI&&window.SFXI[lvl]?(lvl>0&&window.SFXI[lvl-1]?'<img class="sf-prev" src="'+window.SFXI[lvl-1]+'" alt=""><span class="sf-trail"><i class="sfx-paw on"></i><i class="sfx-paw on"></i><i class="sfx-paw on"></i></span>':'')+'<img class="sf-new" src="'+window.SFXI[lvl]+'" alt="'+NAMES[lvl]+'">':'')+'</div><div style="font-size:12px;font-weight:900;letter-spacing:.18em;color:#f04457">STUDYFOX · LEVEL UNLOCKED</div><h2>'+(final?'You are ready for the SAT!':'New level unlocked!')+'</h2><p>'+(final?'You have reached the final StudyFox level. Review your weak topics and confirm your readiness with full mock exams.':'Your steady work is paying off. Keep solving questions, studying topics and tracking your progress.')+'</p><div class="sf-level-pill">LEVEL '+(lvl+1)+' · '+NAMES[lvl]+'</div><p style="font-weight:850;color:#17121f">'+data.xp.toLocaleString()+' XP earned in total</p><button type="button">'+(final?'Keep preparing':'Continue')+'</button></div></div>';
+wrap.querySelector('button').onclick=()=>wrap.remove();document.body.appendChild(wrap);confetti();if(final)data.shownReady=true;save()}
+function award(id,points,label){let day=new Date().toISOString().slice(0,10),key=day+':'+id;if(data.events[key])return;let before=level(data.xp);data.events[key]=1;data.xp+=points;save();toast(points,label);let after=level(data.xp);if(after>before)setTimeout(()=>celebrate(after),450);}
+// STRICT XP RULES: XP is earned only by verified learning. Logging in, opening pages, skipping, wrong answers and clicking around give nothing.
+function awardOnce(id,points,label){let key='once:'+id;if(data.events[key])return false;let before=level(data.xp);data.events[key]=1;data.xp+=points;save();toast(points,label);let after=level(data.xp);if(after>before)setTimeout(()=>celebrate(after),450);return true}
+function hashStr(s){let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))|0;return (h>>>0).toString(36)}
+// 1) Question Bank: +10 XP only when a question is answered correctly on the FIRST try (never after a miss, once per question, ever).
+function readBank(){try{let o=JSON.parse(localStorage.getItem('sf.bank')||'{}');return{solved:o.solved||{},missed:o.missed||{}}}catch(e){return{solved:{},missed:{}}}}
+let bankPrev=readBank();
+function onBank(nb){let ps=bankPrev.solved,pm=bankPrev.missed,ns=nb.solved||{},fresh=Object.keys(ns).filter(id=>ns[id]&&!ps[id]);
+if(fresh.length===1&&!pm[fresh[0]])awardOnce('qb:'+fresh[0],10,'Correct answer · Question Bank');
+bankPrev={solved:Object.assign({},ns),missed:Object.assign({},nb.missed||{})}}
+const nativeSet=Storage.prototype.setItem;
+Storage.prototype.setItem=function(k,v){nativeSet.apply(this,arguments);if(k==='sf.bank'&&this===window.localStorage){try{onBank(JSON.parse(v))}catch(e){}}};
+// 2) Quiz practice: +10 XP only if the answer picked is the correct one (once per question).
+document.addEventListener('click',function(e){let btn=e.target.closest&&e.target.closest('.qa-choice');if(!btn||btn.disabled)return;let box=btn.closest('.qa-choices');if(!box)return;
+let key='qa:'+hashStr((box.parentElement?box.parentElement.textContent:box.textContent).replace(/\s+/g,' ').slice(0,260));
+setTimeout(function(){if(btn.classList.contains('correct')&&!btn.classList.contains('wrong'))awardOnce(key,10,'Correct answer · Quiz')},120)},true);
+// 3) Lessons: +30 XP only when the lesson is watched through to the end (at least 85% of its slides each shown for 2+ seconds). Jumping to the last slide and pressing Play gives nothing.
+const LS={};
+window.addEventListener('message',function(ev){let m=ev.data;if(!m||typeof m!=='object'||!m.sfLesson)return;
+let fr=Array.prototype.find.call(document.querySelectorAll('iframe'),f=>f.contentWindow===ev.source);if(!fr)return;
+let id=fr.title||'lesson',st=LS[id]||(LS[id]={seen:new Set(),last:-1,t:0,total:0}),now=Date.now();
+if(m.sfLesson==='progress'&&typeof m.idx==='number'){if(m.idx===st.last)return;if(st.last>=0&&now-st.t>=2000)st.seen.add(st.last);st.last=m.idx;st.t=now;st.total=m.total||st.total}
+else if(m.sfLesson==='end'){if(st.last>=0&&now-st.t>=1500)st.seen.add(st.last);
+if(st.total>0&&st.seen.size>=Math.ceil(st.total*.85))awardOnce('lesson:'+id,30,'Lesson watched');
+LS[id]={seen:new Set(),last:-1,t:0,total:0}}},true);
+// Make progress visible even if the achievement view is opened after a reload.
+const style=document.createElement('style');style.textContent='.achv-pane .sf-xp-journey{margin:0 0 18px;padding:20px;border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent);border-bottom-width:6px;border-radius:18px;background:linear-gradient(130deg,rgba(255,67,87,.12),var(--surface));color:var(--ink)}.sf-xp-journey .sf-xp-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.sf-xp-journey h3{font-size:20px;margin:0 0 5px;font-weight:900}.sf-xp-journey p{margin:0;color:var(--ink-soft);line-height:1.55}.sf-xp-journey .sf-xp-meter{height:12px;border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent);border-radius:99px;overflow:hidden;margin:14px 0 8px;background:var(--surface)}.sf-xp-journey .sf-xp-meter span{display:block;height:100%;background:linear-gradient(90deg,#ff4357,#ffb347);transition:width .7s}.sf-xp-journey .sf-xp-number{font-size:25px;font-weight:950}.sf-xp-journey .sf-xp-note{font-size:12px}';document.head.appendChild(style);
+function updatePane(){let pane=document.querySelector('.achv-pane');if(!pane)return;let box=pane.querySelector('.sf-xp-journey');if(!box){box=document.createElement('section');box.className='sf-xp-journey';let hero=pane.querySelector('.achv-hero');if(hero)hero.insertAdjacentElement('afterend',box);else pane.prepend(box)}let l=level(data.xp),next=LEVELS[Math.min(l+1,LEVELS.length-1)],start=LEVELS[l],pct=l===LEVELS.length-1?100:Math.max(0,Math.min(100,(data.xp-start)/(next-start)*100));box.innerHTML='<div class="sf-xp-row"><div><h3>Your SAT progress</h3><p>'+NAMES[l]+' · Level '+(l+1)+' / '+LEVELS.length+'</p></div><div class="sf-xp-number">'+data.xp.toLocaleString()+' <span style="font-size:13px">XP</span></div></div><div class="sf-xp-meter"><span style="width:'+pct+'%"></span></div><p class="sf-xp-note">'+(l===LEVELS.length-1?'Final level unlocked. Confirm your readiness with full mock exams.':(next-data.xp)+' XP to the next level')+'</p><p class="sf-xp-note" style="margin-top:7px">+10 XP per question answered correctly on the first try · +30 XP per lesson watched to the end</p>'}
+let obs=new MutationObserver(updatePane);obs.observe(document.documentElement,{childList:true,subtree:true});document.addEventListener('click',()=>setTimeout(updatePane,100));setTimeout(updatePane,500);save();
+})();

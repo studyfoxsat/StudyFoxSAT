@@ -1,0 +1,43 @@
+/* StudyFox Achievements — dark neon dashboard (purple), built on the fox-level system */
+.sfx-pane{--n-bg:#0a0814;--n-card:#110e20;--n-card2:#0c0a18;--n-line:rgba(139,92,246,.24);--n-p:#8b5cf6;--n-p2:#a78bfa;--n-txt:#f3f0fc;--n-soft:#a99fc9;
+position:relative;isolation:isolate;padding:clamp(14px,2.2vw,26px)!important;border-radius:24px;color:var(--n-txt);
+background:radial-gradient(600px 320px at 85% -4%,rgba(139,92,246,.22),transparent 70%),radial-gradient(420px 300px at 0% 100%,rgba(99,60,200,.16),transparent 70%),var(--n-bg);
+border:1px solid var(--n-line);box-shadow:0 30px 80px -40px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.02) inset;overflow-y:auto}
+.sfx-pane *{font-family:Inter,system-ui,sans-serif}
+/* hero banner */
+.sfx-pane .sfx-hero{position:relative;overflow:hidden;flex-direction:row-reverse;justify-content:space-between;gap:12px;min-height:230px;padding:clamp(20px,3.4vw,34px);border-radius:20px;border:1px solid var(--n-line);
+background:radial-gradient(260px 260px at 78% 48%,rgba(190,120,255,.55),rgba(139,92,246,.22) 45%,transparent 70%),linear-gradient(135deg,#150f2c,#0b0816 70%)}
+.sfx-pane .sfx-hero:before{content:"";position:absolute;right:6%;top:50%;width:230px;height:230px;transform:translateY(-50%);border-radius:50%;border:1px solid rgba(200,160,255,.28);box-shadow:0 0 60px rgba(139,92,246,.45) inset;pointer-events:none}
+.sfx-pane .sfx-hero-img{position:relative;z-index:1;height:clamp(130px,18vw,190px);max-width:46%;filter:drop-shadow(0 0 22px rgba(167,139,250,.65)) drop-shadow(0 12px 14px rgba(0,0,0,.5))}
+.sfx-pane .sfx-hero>div{position:relative;z-index:1;max-width:min(54%,420px)}
+.sfx-pane .sfx-lv{display:inline-block;padding:4px 11px;border-radius:6px;font-size:10.5px;letter-spacing:.14em;color:#fff;background:linear-gradient(90deg,#6d3df0,#8b5cf6);box-shadow:0 0 16px rgba(139,92,246,.5)}
+.sfx-pane .sfx-name{margin:12px 0 14px;font-size:clamp(30px,5vw,52px);line-height:1;font-weight:900;font-style:italic;letter-spacing:-.03em;text-transform:uppercase;background:linear-gradient(180deg,#fff 20%,#c4a8ff);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:Inter,sans-serif}
+.sfx-pane .sfx-bar{height:10px;background:rgba(255,255,255,.08);border:1px solid rgba(167,139,250,.25)}
+.sfx-pane .sfx-fill{background:linear-gradient(90deg,#6d3df0,#a78bfa);box-shadow:0 0 16px rgba(139,92,246,.8)}
+.sfx-pane .sfx-sub{color:var(--n-soft);font-size:13px}
+.sfx-pane .sfx-hint,.sfx-pane .sfx-ready{margin:14px 0;padding:13px 16px;border-radius:14px;font-size:13.5px;line-height:1.6;color:var(--n-soft);background:var(--n-card);border:1px solid var(--n-line);border-left:3px solid var(--n-p)}
+.sfx-pane .sfx-ready{color:#fff;font-weight:700;background:linear-gradient(90deg,rgba(139,92,246,.3),var(--n-card))}
+/* stat tiles (injected) */
+.sfx-stats{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:12px;margin:14px 0}
+.sfx-stat{display:flex;align-items:center;gap:14px;padding:16px;border-radius:16px;background:linear-gradient(160deg,var(--n-card),var(--n-card2));border:1px solid var(--n-line)}
+.sfx-stat span{display:block;font-size:11px;letter-spacing:.06em;color:var(--n-soft)}
+.sfx-stat strong{display:block;margin-top:3px;font-size:clamp(18px,2.2vw,24px);font-weight:800;color:var(--n-txt)}
+.sfx-ring{--p:0;flex:none;width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--n-p2) calc(var(--p)*1%),rgba(255,255,255,.08) 0);position:relative;box-shadow:0 0 22px rgba(139,92,246,.35)}
+.sfx-ring:before{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--n-card2)}
+.sfx-ring b{position:relative;font-size:15px;font-weight:800;color:#fff}
+/* level collection */
+.sfx-pane .sfx-grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px;margin-top:6px}
+.sfx-pane .sfx-grid:before{content:"Level collection · 15 fox ranks";grid-column:1/-1;margin:8px 2px 2px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--n-soft)}
+.sfx-pane .sfx-card{position:relative;overflow:hidden;padding:14px 8px 12px;border-radius:16px;background:radial-gradient(90px 70px at 50% 28%,rgba(139,92,246,.2),transparent 75%),linear-gradient(165deg,var(--n-card),var(--n-card2));border:1px solid var(--n-line);transition:transform .2s,border-color .2s,box-shadow .2s}
+.sfx-pane .sfx-card:hover{transform:translateY(-3px);border-color:rgba(167,139,250,.6);box-shadow:0 12px 28px -14px rgba(139,92,246,.7)}
+.sfx-pane .sfx-card img{height:84px;filter:drop-shadow(0 4px 10px rgba(139,92,246,.45))}
+.sfx-pane .sfx-cn{color:var(--n-txt);font-size:12.5px;margin-top:8px}
+.sfx-pane .sfx-cx{margin:6px auto 0;width:max-content;max-width:100%;padding:2px 9px;border-radius:99px;font-size:10.5px;font-weight:600;color:var(--n-soft);background:rgba(255,255,255,.05)}
+.sfx-pane .sfx-card.done .sfx-cx{color:#6ee7b7;background:rgba(52,211,153,.12)}
+.sfx-pane .sfx-card.done:after{content:"✓";position:absolute;top:8px;right:8px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:800;color:#fff;background:#10b981;box-shadow:0 0 10px rgba(16,185,129,.6)}
+.sfx-pane .sfx-card.cur{border-color:var(--n-p2);background:radial-gradient(110px 90px at 50% 30%,rgba(167,139,250,.38),transparent 75%),linear-gradient(165deg,#1b1438,var(--n-card2));box-shadow:0 0 0 1px var(--n-p2),0 0 28px rgba(139,92,246,.55)}
+.sfx-pane .sfx-card.cur .sfx-cx{color:#fff;background:linear-gradient(90deg,#6d3df0,#8b5cf6)}
+.sfx-pane .sfx-card.lock{opacity:1}
+.sfx-pane .sfx-card.lock img{filter:grayscale(1) brightness(.5);opacity:.6}
+@media(max-width:700px){.sfx-stats{grid-template-columns:1fr 1fr}.sfx-stats .sfx-stat:first-child{grid-column:1/-1}.sfx-pane .sfx-hero{flex-direction:column-reverse;align-items:flex-start;min-height:0}.sfx-pane .sfx-hero>div{max-width:100%;width:100%}.sfx-pane .sfx-hero-img{max-width:60%;align-self:center}.sfx-pane .sfx-hero:before{right:50%;top:32%;transform:translate(50%,-50%)}}
+@media(prefers-reduced-motion:reduce){.sfx-pane .sfx-hero-img{animation:none}.sfx-pane .sfx-card{transition:none}}

@@ -1,0 +1,8 @@
+/* Keep authentication controls inside the dedicated auth panel only. */
+#root .auth-email-login-form,
+#root .auth-account-switch { }
+#root .studyfox-auth-root .auth-email-login-form[data-sf-mode-hidden="1"],
+#root .studyfox-auth-root .auth-account-switch[data-sf-mode-hidden="1"],
+#root .studyfox-auth-root form[data-sf-mode-hidden="1"],
+#root .studyfox-auth-root .auth-google-area[data-sf-mode-hidden="1"],
+#root .studyfox-auth-root .auth-divider[data-sf-mode-hidden="1"] { display:none !important; }

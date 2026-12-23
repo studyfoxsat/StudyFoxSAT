@@ -1,0 +1,26 @@
+/* Google-only sign-in screen */
+.studyfox-auth-root .auth-email-login-form,
+.studyfox-auth-root .auth-divider,
+.studyfox-auth-root .auth-account-switch,
+.studyfox-auth-root .auth-google-area ~ .auth-config-note,
+.studyfox-auth-root .auth-google-area + .auth-divider,
+.studyfox-auth-root button.sf-cta {
+  display: none !important;
+}
+.studyfox-auth-root .auth-google-area {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 18px 0;
+}
+.studyfox-auth-root .auth-google-button {
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.studyfox-auth-root .auth-google-button iframe {
+  border-radius: 999px !important;
+}

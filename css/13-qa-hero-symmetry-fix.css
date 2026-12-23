@@ -1,0 +1,12 @@
+/* Practice Arena hero: make the card symmetric */
+html body #root .sat-root.sat-root .ul-card.ul-hero.qa-hero{
+  border-width:2px!important;      /* was 5px at the bottom only */
+  padding:26px 30px!important;     /* equal left/right and top/bottom */
+}
+html body #root .sat-root.sat-root .qa-hero .qa-hero-ring svg{
+  position:absolute!important;     /* inner circle was sitting ~8px up-left of the outer one */
+  top:50%!important;left:50%!important;right:auto!important;bottom:auto!important;
+  inset:50% auto auto 50%!important;
+  width:110px!important;height:110px!important;margin:0!important;
+  transform:translate(-50%,-50%)!important;
+}

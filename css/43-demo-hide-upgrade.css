@@ -1,0 +1,11 @@
+/* demo՝ Upgrade կոճակներ չկան */
+html.sf-demo .sat-upgrade-btn, html.sf-demo [id*="upgrade" i], html.sf-demo [class*="upgrade" i] { display: none !important; }
+/* հեռախոս՝ մենյուի խմբերի անունները երևում են */
+@media (max-width: 700px) {
+  html body #root .sat-root .sat-topnav { flex-wrap: wrap !important; height: auto !important; row-gap: 4px; }
+  html body #root .sat-root .sat-topnav .sat-nav { flex: 1 1 100% !important; flex-wrap: wrap !important; justify-content: center !important; overflow: visible !important; }
+  html body #root .sat-root .sat-topnav .sat-nav-group-label { display: inline !important; font-size: 12px !important; }
+}
+@media (max-width: 700px) {
+  html body #root .sat-root .sat-topnav .sat-nav-group-items .sat-nav-item-label { display: inline !important; }
+}

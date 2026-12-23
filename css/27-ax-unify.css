@@ -1,0 +1,52 @@
+
+/* StudyFox unified design: the Answer Predictor (AI Engine "AX") look applied to the whole app.
+   Tokens are copied from #mlx .ax: radius 22px, soft violet shadow, gradient #7a2ff0 > #9a5cff > #67adff, pill tags, 4px accent top borders. */
+html body .sat-root{--ax-r:22px;--ax-shadow:0 18px 40px -28px rgba(80,40,160,.55);--ax-grad:linear-gradient(135deg,#7a2ff0,#9a5cff 62%,#67adff);--ax-hero:radial-gradient(520px 260px at 92% -20%,rgba(255,255,255,.28),transparent 70%),linear-gradient(135deg,#6d28e8 0%,#9a5cff 55%,#5b8dff 100%);--sf-radius:22px}
+html body .sat-root[data-theme=light]{--bg:#fff;--bg-deep:#f6f2fd;--surface:#fff;--surface-alt:#f1ebfc;--rule:#e2d9f3;--rule-soft:#ece5f8;--ink:#1a1530;--ink-soft:#6b5f82}
+html body .sat-root[data-theme=dark]{--bg-deep:#0d0719;--surface:#1c1234;--surface-alt:#251a45;--rule:#3a2a66;--rule-soft:#2d2050;--ink:#ece4fa;--ink-soft:#b3a5d1;--ax-shadow:0 18px 40px -28px rgba(0,0,0,.8)}
+
+/* cards */
+html body .sat-root :is(.dash-card,.ft-card,.uni-panel,.settings-card,.an-card,.lesson-card,.vocab-card,.quiz-card,.ul-card,.qa-card,.gr-card,.mk-card,.bb-card,.sp-card,.sp-phase-card,.wf-card,.ft-test-card,.ft-mode-card,.ft-bd-card,.an-ring-card,.an-trend-card,.achv-card,.plan-roadmap-card,.pricing-card,.sf-plan-card,.uni-scorecard,.dash-fox-card){border-radius:var(--ax-r)!important;border:1px solid var(--rule)!important;background:var(--surface)!important;box-shadow:var(--ax-shadow)!important}
+html body .sat-root :is(.dash-card,.lesson-card,.ft-test-card,.ft-mode-card,.uni-panel,.sf-plan-card,.pricing-card):hover{transform:translateY(-3px);box-shadow:0 24px 48px -26px rgba(90,40,200,.6)!important}
+html body .sat-root :is(.ft-mode-card,.ft-test-card,.sf-plan-card,.pricing-card,.uni-scorecard){border-top:4px solid #9a5cff!important}
+
+/* hero banners: heroes that already have their own gradient (Grammar, Math, Settings, Achievements, Universities, Calendar) are left alone.
+   The others get a soft violet tint so their text colours keep working in light and dark mode. */
+html body .sat-root :is(.lessons-hero,.dash-fox-hero,.ft-score-hero,.an-hero,.bill-hero,.ul-hero){border-radius:28px!important;border:1px solid var(--rule)!important;background:radial-gradient(520px 260px at 92% -20%,rgba(154,92,255,.22),transparent 70%),linear-gradient(135deg,rgba(109,40,232,.10),rgba(91,141,255,.06)),var(--surface)!important;box-shadow:var(--ax-shadow)!important}
+html body .sat-root :is(.gr-hero,.mlx-hero,.uni-hero,.achv-hero,.cal-hero,.settings-hero){border-radius:26px}
+
+/* layering: sticky side lists and scroll panes always sit above banner shadows, and never get cut by them */
+html body .sat-root .gr-pane .gr-hero{box-shadow:0 18px 40px -28px rgba(90,40,200,.7)!important;z-index:0}
+html body .sat-root .gr-pane .gr-side{z-index:2;padding:4px 6px 8px 2px!important}
+html body .sat-root .gr-pane .gr-main{position:relative;z-index:1}
+html body .sat-root :is(.lessons-pane,.gr-pane) :is(.lessons-hero,.gr-hero,.dash-fox-hero){margin-bottom:4px}
+
+/* buttons and pills */
+html body .sat-root :is(.btn-primary,.wf-btn-primary,.lx-btn-primary,.plan-generate-btn,.bill-hero-btn,.lessons-complete-btn,.sat-upgrade-btn){background:var(--ax-grad)!important;color:#fff!important;border:0!important;border-radius:12px!important;font-weight:800!important;box-shadow:0 18px 34px -19px rgba(122,47,240,.9),0 1px 0 rgba(255,255,255,.38) inset!important}
+html body .sat-root :is(.btn-primary,.wf-btn-primary,.lx-btn-primary,.plan-generate-btn,.lessons-complete-btn):hover{filter:brightness(1.06);transform:translateY(-1px)}
+html body .sat-root :is(.mk-pill,.qb-pill,.sp-pill,.pill,.sat-tag,.ft-tier-tag,.vc-tag,.quiz-badge,.mk-tag,.ul-badge,.achv-tier-pill,.uni-rank-pill,.dash-streak-pill){border-radius:99px!important;font-weight:800!important;letter-spacing:.06em;text-transform:uppercase;font-size:11.5px!important}
+html body .sat-root :is(.chip,.qb-chip,.sp-chip,.co-chip,.ul-chip,.plan-chip,.auth-chip){border-radius:99px!important;border:1px solid var(--rule)!important;background:color-mix(in srgb,var(--surface) 80%,transparent)!important}
+html body .sat-root :is(.chip,.qb-chip,.sp-chip,.co-chip,.ul-chip).active,html body .sat-root :is(.qb-chip,.sp-chip).is-active{background:rgba(154,92,255,.14)!important;border-color:#9a5cff!important;color:#7a2ff0!important}
+
+/* question bank / tests */
+html body .sat-root :is(.ft-choice,.choice-btn){border-radius:16px!important;border:1px solid var(--rule)!important;min-height:52px!important}
+html body .sat-root :is(.ft-choice,.choice-btn):hover{border-color:#9a5cff!important;box-shadow:0 14px 30px -22px rgba(122,47,240,.8)!important}
+html body .sat-root .ft-letter{border-radius:10px!important;background:var(--ax-grad)!important;color:#fff!important;border:0!important}
+html body .sat-root :is(.ft-qhead){border-radius:var(--ax-r)!important}
+
+/* progress tracks (AX: 12px rounded tracks) */
+html body .sat-root :is(.sfx-bar){height:12px;border-radius:99px}
+html body .sat-root .sfx-fill{background:var(--ax-grad)!important}
+
+/* navigation */
+html body .sat-root .sat-sidebar{border-radius:0 var(--ax-r) var(--ax-r) 0!important}
+html body .sat-root .sat-nav-item{border-radius:14px!important;font-weight:700}
+html body .sat-root .sat-nav-item.active{background:linear-gradient(135deg,rgba(154,92,255,.2),rgba(91,141,255,.06))!important;border-color:rgba(154,92,255,.35)!important;color:#7a2ff0!important}
+html body .sat-root[data-theme=dark] .sat-nav-item.active{color:#c9b0ff!important}
+html body .sat-root .sat-page-title{font-weight:850;letter-spacing:-.02em}
+
+/* typography: one font everywhere */
+html body .sat-root,html body .sat-root :is(button,input,select,textarea){font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+html body .sat-root :is(h1,h2,h3){letter-spacing:-.025em;font-weight:800}
+@media(max-width:640px){html body .sat-root :is(.lessons-hero,.dash-fox-hero,.ft-score-hero,.an-hero,.bill-hero){border-radius:22px!important}}
+@media(prefers-reduced-motion:reduce){html body .sat-root *{transition:none!important}}

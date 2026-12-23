@@ -1,0 +1,35 @@
+/* Billing page aligned to the Upgrade window look (bold outlined cards, offset shadow, gradient buttons) */
+html body .sat-root .bill-pane{--pw-ink:var(--ink);--pw-shadow:var(--qb-shadow,rgba(0,0,0,.9))}
+html body .sat-root .bill-hero{background:linear-gradient(rgba(var(--red-rgb),.12),rgba(var(--red-rgb),.12)),var(--surface)!important;color:var(--pw-ink)!important;border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;border-radius:18px!important;box-shadow:5px 7px 0 var(--pw-shadow)!important;backdrop-filter:none!important}
+html body .sat-root .bill-hero-title{color:var(--pw-ink)!important;font-family:var(--font-body)!important;font-weight:800!important}
+html body .sat-root .bill-meter-top{color:var(--ink-soft)!important;font-weight:600}
+html body .sat-root .bill-meter-top strong{color:var(--pw-ink)!important}
+html body .sat-root .bill-meter-track{height:12px!important;background:var(--surface)!important;border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;box-shadow:none!important}
+html body .sat-root .bill-meter-fill{background:linear-gradient(135deg,var(--red),var(--red-bright))!important;box-shadow:none!important}
+html body .sat-root .bill-section-head h3{color:var(--pw-ink)!important;font-weight:800!important}
+html body .sat-root .bill-inner .sf-billing-toggle{border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;background:var(--surface)!important;border-radius:999px!important;box-shadow:0 3px 0 var(--pw-ink)!important;padding:3px!important}
+html body .sat-root .bill-inner .sf-billing-pill{color:var(--pw-ink)!important;background:transparent!important;box-shadow:none!important;font-weight:700!important}
+html body .sat-root .bill-inner .sf-billing-pill.sf-billing-pill-active{background:linear-gradient(135deg,var(--red),var(--red-bright))!important;color:#fff!important}
+html body .sat-root .bill-inner .sf-billing-pill.sf-billing-pill-active .sf-billing-save{background:rgba(255,255,255,.25)!important;color:#fff!important}
+html body .sat-root .bill-inner .sf-billing-pill:not(.sf-billing-pill-active) .sf-billing-save{background:rgba(var(--red-rgb),.14)!important;color:var(--red-bright)!important}
+html body .sat-root .bill-inner .sf-plan-card{background:var(--surface)!important;color:var(--pw-ink)!important;border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;border-bottom-width:5px!important;border-radius:16px!important;box-shadow:none!important;transform:none!important}
+html body .sat-root .bill-inner .sf-plan-card:hover{transform:translateY(-2px)!important}
+html body .sat-root .bill-inner .sf-plan-card:nth-child(2){background:linear-gradient(rgba(var(--red-rgb),.08),rgba(var(--red-rgb),.08)),var(--surface)!important}
+html body .sat-root .bill-inner .sf-plan-card-glow{display:none!important}
+html body .sat-root .bill-inner .sf-plan-card-icon{width:36px;height:36px;border-radius:50%!important;border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;background:linear-gradient(135deg,var(--red-bright),var(--red))!important;color:#fff!important;box-shadow:0 2px 0 var(--pw-ink)!important;display:grid;place-items:center}
+html body .sat-root .bill-inner .sf-plan-card-icon svg{color:#fff!important;stroke:#fff!important}
+html body .sat-root .bill-inner .sf-plan-card-name,html body .sat-root .bill-inner .sf-plan-card-price,html body .sat-root .bill-inner .sf-plan-card-price-amount{color:var(--pw-ink)!important;background:none!important;-webkit-text-fill-color:var(--pw-ink)!important;font-family:var(--font-body)!important;font-weight:800!important}
+html body .sat-root .bill-inner .sf-plan-card-features li{color:var(--pw-ink)!important}
+html body .sat-root .bill-inner .sf-plan-card-features svg{color:var(--red-bright)!important;stroke:var(--red-bright)!important;stroke-width:3!important}
+html body .sat-root .bill-inner .sf-plan-card-ribbon{top:16px!important;right:16px!important;transform:none!important;padding:4px 12px!important;border-radius:999px!important;border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;background:linear-gradient(135deg,var(--gold),#ffb36e)!important;color:#1d1033!important;font-size:10.5px!important;letter-spacing:.06em!important;box-shadow:0 2px 0 var(--pw-ink)!important;white-space:nowrap}
+html body .sat-root .bill-inner .sf-cta,html body .sat-root .bill-hero-btn{border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;border-bottom-width:4px!important;border-radius:12px!important;color:#fff!important;background:linear-gradient(135deg,var(--red),var(--red-bright))!important;box-shadow:none!important;font-weight:800!important;backdrop-filter:none!important}
+html body .sat-root .bill-inner .sf-plan-card:nth-child(2) .sf-cta{background:linear-gradient(135deg,var(--gold),#ffb36e)!important;color:#1d1033!important}
+html body .sat-root .bill-inner .sf-cta *{color:inherit!important}
+html body .sat-root .bill-inner .sf-cta:active:not([disabled]),html body .sat-root .bill-hero-btn:active:not([disabled]){transform:translateY(2px);border-bottom-width:2px!important}
+html body .sat-root .bill-inner .sf-compare-toggle{color:var(--red-bright)!important;font-weight:700!important}
+html body .sat-root .bill-inner .sf-compare-table-wrap{border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;border-radius:12px!important}
+html body .sat-root .bill-inner .sf-compare-table th,html body .sat-root .bill-inner .sf-compare-table td{color:var(--pw-ink)!important;border-color:var(--rule)!important;background:var(--surface)!important}
+/* rewards & codes card */
+html body .sat-root .bill-coupon-card,html body .sat-root .bill-perks{border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;border-bottom-width:5px!important;border-radius:16px!important;box-shadow:none!important;background:var(--surface)!important}
+html body .sat-root .bill-coupon-btn,html body .sat-root .bill-perk-btn{border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;border-bottom-width:4px!important;border-radius:12px!important;color:#fff!important;background:linear-gradient(135deg,var(--red),var(--red-bright))!important;box-shadow:none!important;font-weight:800!important}
+html body .sat-root .bill-coupon-input{border:2px solid color-mix(in srgb,var(--rule,#3a2a66) 45%,transparent)!important;border-radius:12px!important}

@@ -1,0 +1,134 @@
+<!doctype html>
+<!-- StudyFox: single-file build. Open by double-click. -->
+<html lang="en"><head><meta charset="utf-8"><script src="js/config/01-demo-config.js"></script><script src="js/config/02-google-oauth-client-config.js" id="studyfox-google-oauth-client-config"></script><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin"><title>StudyFox</title><meta name="description" content="Independent SAT practice with a question bank, lessons, practice tests and an AI tutor. Not affiliated with College Board."><meta property="og:title" content="StudyFox"><meta property="og:description" content="Independent SAT practice with a question bank, lessons, practice tests and an AI tutor. Not affiliated with College Board."><meta property="og:type" content="website"><meta name="theme-color" content="#7a2ff0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0719" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="StudyFox">
+<meta name="application-name" content="StudyFox">
+<meta name="format-detection" content="telephone=no">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="js/data/03-questions-hard.js"></script>
+<script src="js/data/04-questions-medium.js"></script>
+<script src="js/data/05-fox-images.js"></script><link rel="stylesheet" href="css/01-fox-hero.css" id="sfx-css"><link rel="stylesheet" href="css/02-table-fix.css" id="sf-table-fix">
+<link rel="stylesheet" href="css/03-chat-fix.css" id="sf-chat-fix">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/04-xplat.css" id="sf-xplat">
+<script src="js/features/06-service-worker-register.js"></script>
+<script src="js/features/07-error-overlay.js"></script>
+<script src="js/features/08-a11y.js" id="sf-a11y"></script>
+<link rel="stylesheet" href="css/05-billing-match.css" id="sf-billing-match">
+<link rel="stylesheet" href="css/06-fullbleed-fix.css" id="sf-fullbleed-fix">  <script src="js/data/09-gen-questions.js" id="sfx-gen-questions"></script>
+  <script src="js/data/10-gen2-questions.js" id="sfx-gen2-questions"></script>
+<script src="js/data/11-desmos-hacks.js" id="sfx-desmos-hacks"></script>
+  <script src="js/ml/12-answer-queue.js"></script>
+<script src="js/ml/13-ml.js" id="sf-ml"></script>
+<script src="js/app/14-app.js" type="module"></script>
+<link rel="stylesheet" href="css/07-lessons-patch.css" id="sf-lessons-patch">
+<link rel="stylesheet" href="css/08-grammar-full-page-fix-v1.css" id="studyfox-grammar-full-page-fix-v1">
+<link rel="stylesheet" href="css/09-achievements-visual-upgrade.css" id="studyfox-achievements-visual-upgrade">
+<link rel="stylesheet" href="css/10-md-weight.css" id="sf-md-weight">
+<link rel="stylesheet" href="css/11-upgrade-no-overlap.css" id="sf-upgrade-no-overlap">
+<link rel="stylesheet" href="css/12-chat-vs-upgrade.css" id="sf-chat-vs-upgrade">
+<link rel="stylesheet" href="css/13-qa-hero-symmetry-fix.css" id="qa-hero-symmetry-fix">
+<link rel="stylesheet" href="css/14-auth-buttons-restored-v1.css" id="studyfox-auth-buttons-restored-v1">
+
+<link rel="stylesheet" href="css/15-google-only-ui.css" id="studyfox-google-only-ui">
+</head><body><div id="root"></div><script src="js/features/15-settings-lite.js" id="sf-settings-lite"></script>
+
+<link rel="stylesheet" href="css/16-grammar-window-polish-v1.css" id="studyfox-grammar-window-polish-v1">
+
+
+<link rel="stylesheet" href="css/17-grammar-editorial-redesign-v2.css" id="studyfox-grammar-editorial-redesign-v2">
+
+
+<link rel="stylesheet" href="css/18-achievement-upgrade-v2.css" id="studyfox-achievement-upgrade-v2">
+<script src="js/features/16-xp-system-v2.js" id="studyfox-xp-system-v2"></script>
+
+
+<script src="js/config/17-support-config.js" id="sfx-support-config"></script>
+<script src="js/features/18-support.js" id="sfsupport-js"></script>
+<script src="js/features/19-support-admin.js" id="sfx-support-admin"></script>
+
+
+
+
+<!-- STUDYFOX_AUTH_SINGLE_MODE_V2 -->
+<link rel="stylesheet" href="css/19-auth-single-mode-v2.css" id="studyfox-auth-single-mode-v2">
+<script src="js/features/20-auth-single-mode-v2.js" id="studyfox-auth-single-mode-v2-js"></script>
+
+
+<link rel="stylesheet" href="css/20-ml-lab.css">
+<script src="js/ml/21-ml-lab-data.js"></script>
+<script src="js/ml/22-ml-v2.js" id="sf-ml-v2"></script>
+<script src="js/ml/23-bench.js" id="sf-bench"></script>
+<script src="js/ml/24-viz.js" id="sf-viz"></script>
+<script src="js/ml/25-ai-engine.js" id="sf-ai-engine"></script>
+<script src="js/ml/26-ai-engine-view.js" id="sf-ai-engine-view"></script>
+<script src="js/ml/27-ml-lab.js"></script>
+<!-- CLAUDE-CHANGE 31: basics a public site needs -->
+<link rel="stylesheet" href="css/21-ax-predictor.css" id="sf-ax-predictor">
+<link rel="stylesheet" href="css/22-web-basics.css" id="sf-web-basics">
+<noscript><p style="padding:24px;font:16px system-ui">StudyFox needs JavaScript. Please turn it on and reload the page.</p></noscript>
+<div id="sf-offline" role="status" hidden>You are offline. The AI tutor and sign-in will not work until you reconnect.</div>
+<script src="js/features/28-offline-banner.js"></script>
+<!-- CLAUDE-CHANGE 32: ML/DL Analysis is the only analysis screen. To bring the others back, delete this whole block. -->
+<link rel="stylesheet" href="css/23-one-analysis.css" id="sf-one-analysis">
+<script src="js/features/29-hidden-pages.js"></script>
+<link rel="stylesheet" href="css/24-bg-soft.css" id="sf-bg-soft">
+<link rel="stylesheet" href="css/25-demo-login.css">
+<script src="js/features/30-demo-login.js"></script>
+<link rel="stylesheet" href="css/26-missed-list.css" id="missed-list">
+
+<link rel="stylesheet" href="css/27-ax-unify.css" id="sf-ax-unify">
+<link rel="stylesheet" href="css/28-ax-grammar.css" id="sf-ax-grammar">
+<link rel="stylesheet" href="css/29-math-rules.css" id="sf-mr-css">
+<script src="js/features/31-data.js" id="sf-data"></script>
+<script src="js/features/32-monthly.js" id="sf-monthly"></script>
+<script src="js/features/33-plan-data.js" id="sf-plan-data"></script>
+<link rel="stylesheet" href="css/30-nav-fix.css" id="sfx-nav-fix">
+<script src="js/features/34-nav-blur.js" id="sfx-nav-blur"></script>
+<script src="js/features/35-inapp-reminder.js" id="sfx-inapp-reminder"></script>
+</body></html>
+
+<link rel="stylesheet" href="css/31-grammar-deep-lessons-v3.css" id="studyfox-grammar-deep-lessons-v3">
+
+<link rel="stylesheet" href="css/32-achievements-neon-v4.css" id="studyfox-achievements-neon-v4">
+<script src="js/features/36-achievements-neon-v4.js" id="studyfox-achievements-neon-v4-js"></script>
+
+<link rel="stylesheet" href="css/33-achievements-neon-v5.css" id="studyfox-achievements-neon-v5">
+<link rel="stylesheet" href="css/34-compact-chrome.css" id="sf-compact-chrome">
+<script src="js/features/37-soften-borders.js" id="sf-soften-borders"></script>
+<link rel="stylesheet" href="css/35-no-page-strip.css" id="sf-no-page-strip">
+<link rel="stylesheet" href="css/36-only-upgrade.css" id="sf-only-upgrade">
+<link rel="stylesheet" href="css/37-upgrade-in-topbar.css" id="sf-upgrade-in-topbar">
+<script src="js/features/38-upgrade-in-topbar.js" id="sf-upgrade-in-topbar-js"></script>
+<link rel="stylesheet" href="css/38-upgrade-below-line.css" id="sf-upgrade-below-line">
+
+<link rel="stylesheet" href="css/39-unified-look.css" id="sf-unified-look">
+
+<!-- Restore Upgrade button visibility and preserve the original React click handler -->
+<link rel="stylesheet" href="css/40-restore-upgrade-button.css" id="sf-restore-upgrade-button">
+<script src="js/features/39-restore-upgrade-button.js" id="sf-restore-upgrade-button-js"></script>
+
+
+
+<link rel="stylesheet" href="css/41-upgrade-pill-like-choose-pro.css" id="sf-upgrade-pill-like-choose-pro">
+
+<script src="js/features/40-daily-email-summary-bridge.js" id="sf-daily-email-summary-bridge"></script>
+<!-- DKT model data: config/skill map, LSTM weights (ONNX) and ONNX runtime WASM -->
+<script src="js/ml/41-dkt-config.js"></script>
+<script src="js/ml/42-dkt-model.js"></script>
+<script src="js/ml/43-onnx-wasm.js"></script>
+<!-- ==== onnxruntime-web 1.17.1 (library, unchanged) -->
+<script src="js/vendor/44-onnxruntime-web.js"></script>
+<script src="js/ml/45-dkt.js" id="sf-dkt"></script>
+<link rel="stylesheet" href="css/42-lab-theme.css" id="sf-lab-theme">
+<script src="js/features/46-theme-watch.js"></script>
+<link rel="stylesheet" href="css/43-demo-hide-upgrade.css">
+<script src="js/features/47-about-project.js"></script>

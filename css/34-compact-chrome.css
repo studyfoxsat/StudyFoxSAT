@@ -1,0 +1,71 @@
+/* ===== Compact chrome: thin soft borders + more usable screen area ===== */
+html body .sat-root.sat-root{--sf-soft:color-mix(in srgb,var(--rule) 45%,transparent)}
+/* 1) Replace the heavy 2px white (var(--ink)) rules with a hairline */
+html body .sat-root.sat-root .sat-topnav,
+html body .sat-root.sat-root .sat-page-header{
+  border-bottom:1px solid var(--sf-soft)!important;
+  box-shadow:none!important;
+}
+/* 2) Slimmer top bar and page header */
+html body .sat-root.sat-root .sat-topnav{min-height:46px!important;padding-top:0!important;padding-bottom:0!important}
+html body .sat-root.sat-root .sat-page-header{min-height:40px!important;padding:5px 18px!important;gap:8px!important}
+html body .sat-root.sat-root .sat-page-header .sf-hfox,
+html body .sat-root.sat-root .sat-page-header .sf-hfox[data-k]{width:30px!important;height:30px!important;margin-right:4px!important}
+html body .sat-root.sat-root .sat-page-title{font-size:15px!important}
+html body .sat-root.sat-root .sat-upgrade-btn{padding-top:4px!important;padding-bottom:4px!important}
+
+/* 3) Tutor chat: wider messages, tighter paddings */
+html body .sat-root.sat-root .chat-pane{padding:12px 16px!important}
+html body .sat-root.sat-root .msg-row{margin-bottom:10px!important}
+html body .sat-root.sat-root .msg-bubble{max-width:94%!important;padding:10px 14px!important}
+html body .sat-root.sat-root .msg-bubble.assistant{border:1px solid var(--sf-soft)!important;box-shadow:none!important}
+html body .sat-root.sat-root .msg-bubble.assistant::before{width:2px!important}
+
+/* 4) Composer: hairline borders, compact */
+html body .sat-root.sat-root .composer{
+  padding:8px 14px 10px!important;
+  border-top:1px solid var(--sf-soft)!important;
+}
+html body .sat-root.sat-root .composer-tag-row{margin-bottom:6px!important}
+html body .sat-root.sat-root .composer-row{
+  border:1px solid var(--sf-soft)!important;
+  box-shadow:none!important;
+  border-radius:14px!important;
+  padding:3px!important;
+}
+html body .sat-root.sat-root .composer-row:focus-within{
+  border-color:rgba(var(--gold-rgb),.55)!important;
+  box-shadow:0 0 0 2px rgba(var(--gold-rgb),.15)!important;
+}
+html body .sat-root.sat-root .domain-select{border:1px solid var(--sf-soft)!important;padding:4px 10px!important}
+
+/* 5) Less side/top padding on regular pages, so content uses the full width */
+html body .sat-root.sat-root .sat-content{max-width:none!important;padding:16px 20px!important}
+
+/* ===== v3: soften every heavy white/ink outline in the app ===== */
+html body #root .sat-root.sat-root .sat-topnav,html body #root .sat-root.sat-root .sat-page-header{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root .an2-eyebrow,html body #root .sat-root.sat-root .ft-eyebrow,html body #root .sat-root.sat-root .ov-eyebrow,html body #root .sat-root.sat-root .plan-eyebrow,html body #root .sat-root.sat-root .qz-eyebrow,html body #root .sat-root.sat-root .sp-eyebrow,html body #root .sat-root.sat-root .ul-eyebrow,html body #root .sat-root.sat-root .lessons-info-eyebrow,html body #root .sat-root.sat-root .quiz-card-eyebrow,html body #root .sat-root.sat-root .chat-empty-eyebrow{border-color:var(--sf-soft)!important;box-shadow:none!important;}
+html body #root .sat-root.sat-root .achv-card,html body #root .sat-root.sat-root .an2-panel,html body #root .sat-root.sat-root .an2-kpi,html body #root .sat-root.sat-root .an2-callout,html body #root .sat-root.sat-root .ov-panel,html body #root .sat-root.sat-root .ov-stat,html body #root .sat-root.sat-root .ov-fox,html body #root .sat-root.sat-root .ul-card,html body #root .sat-root.sat-root .ul-hero-score,html body #root .sat-root.sat-root .settings-card,html body #root .sat-root.sat-root .ft-card,html body #root .sat-root.sat-root .sp-card,html body #root .sat-root.sat-root .lx-side,html body #root .sat-root.sat-root .notif-item,html body #root .sat-root.sat-root .notif-empty,html body #root .sat-root.sat-root .dash-panel,html body #root .sat-root.sat-root .dash-fox-card,html body #root .sat-root.sat-root .referral-code-card,html body #root .sat-root.sat-root .referral-claim-card,html body #root .sat-root.sat-root .plan-form-card,html body #root .sat-root.sat-root .plan-summary,html body #root .sat-root.sat-root .plan-roadmap-card,html body #root .sat-root.sat-root .plan-phase-premium,html body #root .sat-root.sat-root .uni-panel,html body #root .sat-root.sat-root .uni-scorecard,html body #root .sat-root.sat-root .qz-setup,html body #root .sat-root.sat-root .qz-card,html body #root .sat-root.sat-root .qz-stat,html body #root .sat-root.sat-root .qz-empty,html body #root .sat-root.sat-root .quiz-card,html body #root .sat-root.sat-root .quiz-toolbar,html body #root .sat-root.sat-root .quiz-stats-bar,html body #root .sat-root.sat-root .quiz-empty,html body #root .sat-root.sat-root .quiz-explanation,html body #root .sat-root.sat-root .quiz-mentor,html body #root .sat-root.sat-root .lessons-stats-bar,html body #root .sat-root.sat-root .lessons-continue-banner,html body #root .sat-root.sat-root .lesson-card,html body #root .sat-root.sat-root .comm-podium-card,html body #root .sat-root.sat-root .settings-profile,html body #root .sat-root.sat-root .settings-empty,html body #root .sat-root.sat-root .apr-stat,html body #root .sat-root.sat-root .apr-card,html body #root .sat-root.sat-root .apr-empty,html body #root .sat-root.sat-root .apr-note,html body #root .sat-root.sat-root .ft-test-card,html body #root .sat-root.sat-root .ft-mode-card,html body #root .sat-root.sat-root .ft-bd-card,html body #root .sat-root.sat-root .ft-notice,html body #root .sat-root.sat-root .hl-pop,html body #root .sat-root.sat-root .ov-task,html body #root .sat-root.sat-root .qa-dom,html body #root .sat-root.sat-root .qa-lvl,html body #root .sat-root.sat-root .ul-tile,html body #root .sat-root.sat-root .ul-week,html body #root .sat-root.sat-root .ul-empty,html body #root .sat-root.sat-root .ul-alert,html body #root .sat-root.sat-root .ul-row,html body #root .sat-root.sat-root .cal-day,html body #root .sat-root.sat-root .cal-milestone,html body #root .sat-root.sat-root .sp-perk,html body #root .sat-root.sat-root .sp-task,html body #root .sat-root.sat-root .chip,html body #root .sat-root.sat-root .qa-flame,html body #root .sat-root.sat-root .an2-test,html body #root .sat-root.sat-root .ov-dot,html body #root .sat-root.sat-root .dash-callout,html body #root .sat-root.sat-root .dash-practice-item,html body #root .sat-root.sat-root .discuss-thread-row,html body #root .sat-root.sat-root .an-skill-row,html body #root .sat-root.sat-root .an-trend-card,html body #root .sat-root.sat-root .apr-row,html body #root .sat-root.sat-root .uni-item,html body #root .sat-root.sat-root .uni-weekrow,html body #root .sat-root.sat-root .uni-warning,html body #root .sat-root.sat-root .hl-item,html body #root .sat-root.sat-root .achv-hero,html body #root .sat-root.sat-root .an2-hero,html body #root .sat-root.sat-root .ov-hero,html body #root .sat-root.sat-root .ul-hero,html body #root .sat-root.sat-root .qa-hero,html body #root .sat-root.sat-root .uni-hero,html body #root .sat-root.sat-root .cal-hero,html body #root .sat-root.sat-root .lessons-hero,html body #root .sat-root.sat-root .dash-fox-hero,html body #root .sat-root.sat-root .settings-hero{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root .ov-stat:hover,html body #root .sat-root.sat-root .ov-task:hover,html body #root .sat-root.sat-root .ul-tile:hover,html body #root .sat-root.sat-root .qa-dom:hover,html body #root .sat-root.sat-root .qa-lvl:hover,html body #root .sat-root.sat-root .achv-card:hover{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root .cal-day.is-today{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root .settings-search,html body #root .sat-root.sat-root .settings-select,html body #root .sat-root.sat-root .settings-input,html body #root .sat-root.sat-root .settings-code,html body #root .sat-root.sat-root .settings-icon-btn,html body #root .sat-root.sat-root .sp-input,html body #root .sat-root.sat-root .ul-input,html body #root .sat-root.sat-root .ul-search,html body #root .sat-root.sat-root .lx-select,html body #root .sat-root.sat-root .domain-select,html body #root .sat-root.sat-root .qz-select,html body #root .sat-root.sat-root .ft-spr-input,html body #root .sat-root.sat-root .discuss-input,html body #root .sat-root.sat-root .discuss-textarea,html body #root .sat-root.sat-root .composer-row,html body #root .sat-root.sat-root .achv-hero-chip,html body #root .sat-root.sat-root .ov-chip,html body #root .sat-root.sat-root .ul-seg,html body #root .sat-root.sat-root .qz-seg{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root .seg,html body #root .sat-root.sat-root .ul-seg,html body #root .sat-root.sat-root .qz-seg{border-color:var(--sf-soft)!important;box-shadow:none!important;}
+html body #root .sat-root.sat-root .sp-chip,html body #root .sat-root.sat-root .ul-chip,html body #root .sat-root.sat-root .plan-chip,html body #root .sat-root.sat-root .ul-more,html body #root .sat-root.sat-root .av-tab{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root .qz-choice,html body #root .sat-root.sat-root .qa-choice,html body #root .sat-root.sat-root .ft-choice,html body #root .sat-root.sat-root .choice-btn{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root .btn-primary,html body #root .sat-root.sat-root .ov-btn.primary,html body #root .sat-root.sat-root .qz-btn.primary,html body #root .sat-root.sat-root .qa-go,html body #root .sat-root.sat-root .lx-btn-primary,html body #root .sat-root.sat-root .an2-btn{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root .btn-ghost,html body #root .sat-root.sat-root .ov-btn.ghost,html body #root .sat-root.sat-root .qz-btn.ghost,html body #root .sat-root.sat-root .lx-btn:not(.lx-btn-primary),html body #root .sat-root.sat-root .apr-ghost{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root[data-theme] .settings-hero,html body #root .sat-root.sat-root .settings-hero{border-color:var(--sf-soft)!important;}
+html body #root .sat-root.sat-root{--sf-soft:color-mix(in srgb,var(--rule) 45%,transparent)}
+html body #root .sat-root.sat-root .sat-topnav,html body #root .sat-root.sat-root .sat-page-header{border-bottom:1px solid var(--sf-soft)!important}
+html body #root .sat-root.sat-root .composer-row,html body #root .sat-root.sat-root .domain-select,html body #root .sat-root.sat-root .composer{border-color:var(--sf-soft)!important;border-width:1px!important;box-shadow:none!important}
+/* same centred column as the other pages */
+html body #root .sat-root.sat-root .dash-pane:is(.calendar-pane,:has(> .notif-empty),:has(> .notif-list),:has(> .dash-callout:first-child:last-child)){padding-inline:max(24px,calc((100% - 1100px)/2))!important}
+/* calculator: the footer fox no longer covers the = button */
+html body .sf-calc-foot::before{top:auto!important;bottom:0;height:34px!important}
+/* Question Bank speed: rows off screen are not laid out or painted until you scroll to them */
+html body .sat-root .qb-main .qb-row{content-visibility:auto;contain-intrinsic-size:auto 156px}
+/* Question Bank: soft borders from the very first frame (no white flash) */
+html body #root .sat-root.sat-root .qb-main,
+html body #root .sat-root.sat-root .qb-paper,
+html body #root .sat-root.sat-root .qb-rail-btn:not(.on),
+html body #root .sat-root.sat-root .qb-chip:not(.done):not(.missed){border-color:color-mix(in srgb,var(--rule) 45%,transparent)!important;transition-property:transform,background!important}

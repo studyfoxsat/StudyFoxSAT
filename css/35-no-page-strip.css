@@ -1,0 +1,18 @@
+/* Remove the lower "page title" strip; keep only the Upgrade / Premium button, floated into the top bar */
+@media (min-width:901px){
+  html body #root .sat-root.sat-root .sat-page-header{
+    position:fixed!important;top:0!important;right:18px!important;left:auto!important;
+    z-index:60!important;height:46px!important;min-height:0!important;width:auto!important;
+    padding:0!important;margin:0!important;gap:8px!important;
+    background:transparent!important;border:0!important;box-shadow:none!important;
+    backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+    display:flex!important;align-items:center!important;
+  }
+}
+@media (max-width:900px){
+  html body #root .sat-root.sat-root .sat-page-header{min-height:0!important;padding:4px 12px!important;justify-content:flex-end!important;border:0!important;background:transparent!important}
+}
+html body #root .sat-root.sat-root .sat-page-header .sat-page-title,
+html body #root .sat-root.sat-root .sat-page-header .sf-hfox,
+html body #root .sat-root.sat-root .sat-page-header .ai-tutor-header-icon,
+html body #root .sat-root.sat-root .sat-page-header .sat-header-spacer{display:none!important}

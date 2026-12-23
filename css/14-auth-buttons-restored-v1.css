@@ -1,0 +1,5 @@
+.auth-email-login-form{display:flex;flex-direction:column;gap:14px;width:100%;margin-top:14px}
+.auth-account-switch{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:8px;color:var(--text-muted,#6b7280);font-size:13px}
+.auth-email-login-form .auth-submit{margin-top:2px}
+.auth-account-switch .auth-link-button{font-size:13px}
+@media(max-width:480px){.auth-email-login-form{gap:12px}.auth-account-switch{font-size:12px}}

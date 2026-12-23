@@ -1,0 +1,39 @@
+/* Answer Predictor pages in the AI Engine style. Tokens (--r, --shadow) come from #mlx .ax in the engine CSS. */
+#mlx .ax-hero:not(:has(.ax-hero-r)){grid-template-columns:minmax(0,1fr)}
+#mlx .ax-hero.sm{padding:28px 32px}#mlx .ax-hero.sm h2{font-size:34px}
+#mlx .ax-hero h2 em{font-style:normal;font-size:.42em;font-weight:700;opacity:.8;margin-left:10px;letter-spacing:0}
+#mlx .ax-hero-p{margin:0 0 16px;max-width:62ch;opacity:.94;font-size:15.5px;line-height:1.55}#mlx .ax-hero-p p{margin:0 0 8px}#mlx .ax-hero-p:empty{display:none}
+#mlx .ax-btn{border:0;border-radius:12px;padding:0 20px;font-weight:800;background:var(--sf-grad,linear-gradient(135deg,#7a2ff0,#9a5cff 62%,#67adff));color:#fff}
+#mlx .ax-hero .ax-btn{background:#fff;color:#5b21d6;height:40px}#mlx .ax-hero .ax-btn:hover{background:#fff}
+#mlx .ax-cards4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+#mlx .ax-feat{border-top:4px solid var(--c,#9a5cff);display:flex;flex-direction:column;gap:6px}#mlx .ax-feat>b{font-size:15.5px}
+#mlx .ax-feat>p{margin:0 0 6px;font-size:13.5px;line-height:1.5;color:var(--ink-soft,#6b5f82)}#mlx .ax-feat>.sv-bar{margin-top:auto}
+#mlx .ax-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;counter-reset:s}
+#mlx .ax-steps>div{position:relative;min-width:0;padding:18px 18px 18px 66px;border-radius:22px;background:var(--surface,#fff);border:1px solid var(--rule,#e2d9f3);box-shadow:var(--shadow)}
+#mlx .ax-steps>div::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,#7a2ff0,#9a5cff 62%,#67adff)}
+#mlx .ax-steps b{display:block;font-size:15px}#mlx .ax-steps span{display:block;margin-top:2px;font-size:13.5px;line-height:1.5;color:var(--ink-soft,#6b5f82)}
+#mlx .ax-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:14px}
+#mlx .ax-tile{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0;padding:18px 14px;text-align:center;border-radius:22px;background:var(--surface,#fff);border:1px solid var(--rule,#e2d9f3);border-top:4px solid var(--c,#9a5cff);box-shadow:var(--shadow)}
+#mlx .ax-tile>small:first-child{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft,#6b5f82)}
+#mlx .ax-tile>b{font-size:30px;line-height:1.1;letter-spacing:-.02em}#mlx .ax-tile svg.mlx-ring~b{font-size:15.5px;letter-spacing:0}
+#mlx .ax-tile>span,#mlx .ax-tile>small{font-size:13px;color:var(--ink-soft,#6b5f82)}
+#mlx .ax-ul{margin:4px 0 0;padding-left:18px;font-size:14px;line-height:1.55}#mlx .ax-ul li{margin:6px 0}
+#mlx .ax-pro{border-top:4px solid #12a679}#mlx .ax-con{border-top:4px solid #ff8a3d}
+#mlx .ax-tag{padding:3px 10px;border-radius:99px;font-size:11.5px!important;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+#mlx .ax-tag.ok{background:rgba(18,166,121,.14);color:#0e8a64!important}#mlx .ax-tag.warn{background:rgba(255,138,61,.16);color:#c25a12!important}
+#mlx .ax-h.warn>i{background:#ff8a3d}#mlx .ax-health.auto{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+#mlx .ax-b{grid-template-columns:minmax(96px,34%) 1fr 58px}#mlx .ax-b span{overflow-wrap:anywhere}
+#mlx .ax .pa-row{grid-template-columns:minmax(110px,32%) 1fr 72px;margin:8px 0;font-size:13.5px}#mlx .ax .pa-track{height:12px;background:var(--rule,#e2d9f3)}
+#mlx .ax .pa-next{margin:0;border-radius:22px;box-shadow:0 22px 44px -26px rgba(90,40,200,.8)}
+#mlx .ax #dl-line:not(:empty){margin-top:18px;padding:20px;border-radius:22px;background:var(--surface,#fff);border:1px solid var(--rule,#e2d9f3);box-shadow:var(--shadow)}
+#mlx .ax #dl-line h3{font-size:16px;margin:0 0 10px}#mlx .ax .dl-flow{margin-bottom:0}#mlx .ax .dl-ctl{margin-top:0}
+#mlx .ax #mlx-satc{display:grid;gap:34px}#mlx .ax .ax-rel svg:not(.mlx-ring){max-width:380px;margin:0 auto}
+#mlx#mlx .ax :is(.pa-tile,.mlx-live,.mlx-ctl,.mlx-res,.dl-box,.dl-ctl,.mlx-warn,.mlx-me,details,.tw,.mlx-who>div,.mlx-m,.pa-sim,.ms){border-radius:22px}
+#mlx#mlx .ax :is(.mlx-live,.mlx-ctl,.mlx-res,.dl-box,.dl-ctl,details,.mlx-who>div,.pa-sim){box-shadow:var(--shadow)}
+#mlx#mlx .ax .ax-card .tw{border:0;box-shadow:none;background:none;padding:0}
+#mlx#mlx .ax .ax-card .tw table{min-width:0}
+#mlx .ax-tile svg.mlx-ring{--ring:112px;margin:0 auto 6px}#mlx .ax-next-row svg.mlx-ring{--ring:120px;margin:0}
+#mlx .ax-ev{margin:0 0 16px}#mlx .ax-ev-h{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px;margin-bottom:4px}#mlx .ax-ev-h span{font-size:12.5px;font-weight:700}#mlx .ax-ev>small{color:var(--ink-soft,#6b5f82);font-size:12px}
+#mlx .ax-b i{position:relative}#mlx .ax-b s{position:absolute;top:-2px;bottom:-2px;width:2px;background:#fbbf24;text-decoration:none}
+#mlx#mlx #mlx-satc svg text.sat-v{fill:#fff;font-weight:800;font-size:11px}
+#mlx .ax .pa-pred{display:grid;gap:34px;margin:0!important}
